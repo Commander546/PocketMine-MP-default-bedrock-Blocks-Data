@@ -1,6 +1,5 @@
 {
     "mc_version": "1.26.30",
-    "pmmp_version": "5.44.3",
     "minecraft:air": [],
     "minecraft:activator_rail": {
         "rail_data_bit": false,
