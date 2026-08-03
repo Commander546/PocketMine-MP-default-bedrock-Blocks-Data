@@ -2,48 +2,54 @@
     "mc_version": "1.26.30",
     "minecraft:air": [],
     "minecraft:activator_rail": {
-        "rail_data_bit": false,
-        "rail_direction": 0
+        "rail_data_bit": true,
+        "rail_direction": 5
     },
     "minecraft:anvil": {
-        "minecraft:cardinal_direction": "north"
+        "minecraft:cardinal_direction": "west"
+    },
+    "minecraft:chipped_anvil": {
+        "minecraft:cardinal_direction": "west"
+    },
+    "minecraft:damaged_anvil": {
+        "minecraft:cardinal_direction": "west"
     },
     "minecraft:azalea": [],
     "minecraft:flowering_azalea": [],
     "minecraft:bamboo": {
-        "age_bit": false,
-        "bamboo_leaf_size": "no_leaves",
-        "bamboo_stalk_thickness": "thin"
+        "age_bit": true,
+        "bamboo_leaf_size": "large_leaves",
+        "bamboo_stalk_thickness": "thick"
     },
     "minecraft:bamboo_sapling": {
-        "age_bit": false
+        "age_bit": true
     },
     "minecraft:standing_banner": {
-        "ground_sign_direction": 0
+        "ground_sign_direction": 15
     },
     "minecraft:wall_banner": {
-        "facing_direction": 2
+        "facing_direction": 4
     },
     "minecraft:barrel": {
-        "facing_direction": 0,
-        "open_bit": false
+        "facing_direction": 5,
+        "open_bit": true
     },
     "minecraft:barrier": [],
     "minecraft:beacon": [],
     "minecraft:bed": {
-        "direction": 2,
-        "head_piece_bit": false,
-        "occupied_bit": false
+        "direction": 1,
+        "head_piece_bit": true,
+        "occupied_bit": true
     },
     "minecraft:bedrock": {
-        "infiniburn_bit": false
+        "infiniburn_bit": true
     },
     "minecraft:beetroot": {
-        "growth": 0
+        "growth": 7
     },
     "minecraft:bell": {
-        "attachment": "standing",
-        "direction": 2,
+        "attachment": "multiple",
+        "direction": 1,
         "toggle_bit": false
     },
     "minecraft:blue_ice": [],
@@ -53,122 +59,136 @@
     },
     "minecraft:bookshelf": [],
     "minecraft:chiseled_bookshelf": {
-        "books_stored": 0,
-        "direction": 2
+        "books_stored": 63,
+        "direction": 1
     },
     "minecraft:brewing_stand": {
-        "brewing_stand_slot_a_bit": false,
-        "brewing_stand_slot_b_bit": false,
-        "brewing_stand_slot_c_bit": false
+        "brewing_stand_slot_a_bit": true,
+        "brewing_stand_slot_b_bit": true,
+        "brewing_stand_slot_c_bit": true
     },
     "minecraft:brick_stairs": {
-        "upside_down_bit": false,
-        "weirdo_direction": 3
+        "upside_down_bit": true,
+        "weirdo_direction": 1
     },
     "minecraft:brick_block": [],
     "minecraft:brown_mushroom": [],
     "minecraft:cactus": {
-        "age": 0
+        "age": 15
     },
     "minecraft:cake": {
-        "bite_counter": 0
+        "bite_counter": 6
     },
     "minecraft:campfire": {
-        "extinguished": true,
-        "minecraft:cardinal_direction": "north"
+        "extinguished": false,
+        "minecraft:cardinal_direction": "west"
     },
     "minecraft:soul_campfire": {
-        "extinguished": true,
-        "minecraft:cardinal_direction": "north"
+        "extinguished": false,
+        "minecraft:cardinal_direction": "west"
     },
     "minecraft:carrots": {
-        "growth": 0
+        "growth": 7
     },
     "minecraft:chest": {
-        "minecraft:cardinal_direction": "north"
+        "minecraft:cardinal_direction": "west"
     },
     "minecraft:clay": [],
     "minecraft:coal_block": [],
     "minecraft:cobblestone": [],
     "minecraft:mossy_cobblestone": [],
     "minecraft:stone_stairs": {
-        "upside_down_bit": false,
-        "weirdo_direction": 3
+        "upside_down_bit": true,
+        "weirdo_direction": 1
     },
     "minecraft:mossy_cobblestone_stairs": {
-        "upside_down_bit": false,
-        "weirdo_direction": 3
+        "upside_down_bit": true,
+        "weirdo_direction": 1
     },
     "minecraft:web": [],
     "minecraft:cocoa": {
-        "age": 0,
-        "direction": 0
+        "age": 2,
+        "direction": 3
     },
+    "minecraft:brain_coral_block": [],
+    "minecraft:bubble_coral_block": [],
+    "minecraft:fire_coral_block": [],
+    "minecraft:horn_coral_block": [],
     "minecraft:tube_coral_block": [],
+    "minecraft:dead_brain_coral_block": [],
+    "minecraft:dead_bubble_coral_block": [],
+    "minecraft:dead_fire_coral_block": [],
+    "minecraft:dead_horn_coral_block": [],
+    "minecraft:dead_tube_coral_block": [],
     "minecraft:daylight_detector": {
-        "redstone_signal": 0
+        "redstone_signal": 15
+    },
+    "minecraft:daylight_detector_inverted": {
+        "redstone_signal": 15
     },
     "minecraft:deadbush": [],
     "minecraft:detector_rail": {
-        "rail_data_bit": false,
-        "rail_direction": 0
+        "rail_data_bit": true,
+        "rail_direction": 5
     },
     "minecraft:diamond_block": [],
+    "minecraft:coarse_dirt": [],
     "minecraft:dirt": [],
+    "minecraft:dirt_with_roots": [],
     "minecraft:sunflower": {
-        "upper_block_bit": false
+        "upper_block_bit": true
     },
     "minecraft:lilac": {
-        "upper_block_bit": false
+        "upper_block_bit": true
     },
     "minecraft:rose_bush": {
-        "upper_block_bit": false
+        "upper_block_bit": true
     },
     "minecraft:peony": {
-        "upper_block_bit": false
+        "upper_block_bit": true
     },
     "minecraft:pink_petals": {
-        "growth": 0,
-        "minecraft:cardinal_direction": "north"
+        "growth": 3,
+        "minecraft:cardinal_direction": "west"
     },
     "minecraft:tall_grass": {
-        "upper_block_bit": false
+        "upper_block_bit": true
     },
     "minecraft:large_fern": {
-        "upper_block_bit": false
+        "upper_block_bit": true
     },
     "minecraft:pitcher_plant": {
-        "upper_block_bit": false
+        "upper_block_bit": true
     },
     "minecraft:pitcher_crop": {
-        "growth": 3,
-        "upper_block_bit": false
+        "growth": 4,
+        "upper_block_bit": true
     },
     "minecraft:dragon_egg": [],
     "minecraft:dried_kelp_block": [],
     "minecraft:emerald_block": [],
     "minecraft:enchanting_table": [],
     "minecraft:end_portal_frame": {
-        "end_portal_eye_bit": false,
-        "minecraft:cardinal_direction": "north"
+        "end_portal_eye_bit": true,
+        "minecraft:cardinal_direction": "west"
     },
     "minecraft:end_rod": {
-        "facing_direction": 0
+        "facing_direction": 4
     },
     "minecraft:end_stone": [],
     "minecraft:end_bricks": [],
     "minecraft:end_brick_stairs": {
-        "upside_down_bit": false,
-        "weirdo_direction": 3
+        "upside_down_bit": true,
+        "weirdo_direction": 1
     },
     "minecraft:ender_chest": {
-        "minecraft:cardinal_direction": "north"
+        "minecraft:cardinal_direction": "west"
     },
     "minecraft:farmland": {
-        "moisturized_amount": 0
+        "moisturized_amount": 7
     },
     "minecraft:fire": {
-        "age": 0
+        "age": 15
     },
     "minecraft:dandelion": [],
     "minecraft:poppy": [],
@@ -184,29 +204,38 @@
     "minecraft:white_tulip": [],
     "minecraft:torchflower": [],
     "minecraft:torchflower_crop": {
-        "growth": 0
+        "growth": 1
     },
     "minecraft:flower_pot": {
         "update_bit": false
     },
     "minecraft:frosted_ice": {
-        "age": 0
+        "age": 3
     },
     "minecraft:furnace": {
-        "minecraft:cardinal_direction": "north"
+        "minecraft:cardinal_direction": "west"
+    },
+    "minecraft:lit_furnace": {
+        "minecraft:cardinal_direction": "west"
     },
     "minecraft:blast_furnace": {
-        "minecraft:cardinal_direction": "north"
+        "minecraft:cardinal_direction": "west"
+    },
+    "minecraft:lit_blast_furnace": {
+        "minecraft:cardinal_direction": "west"
     },
     "minecraft:smoker": {
-        "minecraft:cardinal_direction": "north"
+        "minecraft:cardinal_direction": "west"
+    },
+    "minecraft:lit_smoker": {
+        "minecraft:cardinal_direction": "west"
     },
     "minecraft:glass": [],
     "minecraft:glass_pane": [],
     "minecraft:glowingobsidian": [],
     "minecraft:glowstone": [],
     "minecraft:glow_lichen": {
-        "multi_face_direction_bits": 0
+        "multi_face_direction_bits": 63
     },
     "minecraft:gold_block": [],
     "minecraft:grass_block": [],
@@ -220,8 +249,8 @@
         "pillar_axis": "y"
     },
     "minecraft:hopper": {
-        "facing_direction": 0,
-        "toggle_bit": false
+        "facing_direction": 5,
+        "toggle_bit": true
     },
     "minecraft:ice": [],
     "minecraft:info_update": [],
@@ -229,58 +258,89 @@
     "minecraft:invisible_bedrock": [],
     "minecraft:iron_block": [],
     "minecraft:iron_bars": [],
+    "minecraft:exposed_copper_bars": [],
     "minecraft:copper_bars": [],
+    "minecraft:oxidized_copper_bars": [],
+    "minecraft:weathered_copper_bars": [],
+    "minecraft:waxed_exposed_copper_bars": [],
+    "minecraft:waxed_copper_bars": [],
+    "minecraft:waxed_oxidized_copper_bars": [],
+    "minecraft:waxed_weathered_copper_bars": [],
     "minecraft:iron_door": {
-        "door_hinge_bit": false,
-        "minecraft:cardinal_direction": "east",
-        "open_bit": false,
-        "upper_block_bit": false
+        "door_hinge_bit": true,
+        "minecraft:cardinal_direction": "north",
+        "open_bit": true,
+        "upper_block_bit": true
     },
     "minecraft:iron_trapdoor": {
-        "direction": 3,
-        "open_bit": false,
-        "upside_down_bit": false
+        "direction": 1,
+        "open_bit": true,
+        "upside_down_bit": true
     },
     "minecraft:frame": {
-        "facing_direction": 0,
-        "item_frame_map_bit": false,
+        "facing_direction": 5,
+        "item_frame_map_bit": true,
         "item_frame_photo_bit": false
     },
     "minecraft:glow_frame": {
-        "facing_direction": 0,
-        "item_frame_map_bit": false,
+        "facing_direction": 5,
+        "item_frame_map_bit": true,
         "item_frame_photo_bit": false
     },
     "minecraft:jukebox": [],
     "minecraft:ladder": {
-        "facing_direction": 2
+        "facing_direction": 4
     },
     "minecraft:lantern": {
-        "hanging": false
+        "hanging": true
     },
     "minecraft:soul_lantern": {
-        "hanging": false
+        "hanging": true
+    },
+    "minecraft:exposed_copper_lantern": {
+        "hanging": true
     },
     "minecraft:copper_lantern": {
-        "hanging": false
+        "hanging": true
+    },
+    "minecraft:oxidized_copper_lantern": {
+        "hanging": true
+    },
+    "minecraft:weathered_copper_lantern": {
+        "hanging": true
+    },
+    "minecraft:waxed_exposed_copper_lantern": {
+        "hanging": true
+    },
+    "minecraft:waxed_copper_lantern": {
+        "hanging": true
+    },
+    "minecraft:waxed_oxidized_copper_lantern": {
+        "hanging": true
+    },
+    "minecraft:waxed_weathered_copper_lantern": {
+        "hanging": true
     },
     "minecraft:lapis_block": [],
     "minecraft:flowing_lava": {
-        "liquid_depth": 0
+        "liquid_depth": 15
+    },
+    "minecraft:lava": {
+        "liquid_depth": 15
     },
     "minecraft:lectern": {
-        "minecraft:cardinal_direction": "north",
-        "powered_bit": false
+        "minecraft:cardinal_direction": "west",
+        "powered_bit": true
     },
     "minecraft:lever": {
-        "lever_direction": "up_east_west",
-        "open_bit": false
+        "lever_direction": "west",
+        "open_bit": true
     },
     "minecraft:magma": [],
     "minecraft:melon_block": [],
     "minecraft:melon_stem": {
-        "facing_direction": 0,
-        "growth": 0
+        "facing_direction": 5,
+        "growth": 7
     },
     "minecraft:mob_spawner": [],
     "minecraft:mycelium": [],
@@ -288,22 +348,22 @@
     "minecraft:red_nether_brick": [],
     "minecraft:nether_brick_fence": [],
     "minecraft:nether_brick_stairs": {
-        "upside_down_bit": false,
-        "weirdo_direction": 3
+        "upside_down_bit": true,
+        "weirdo_direction": 1
     },
     "minecraft:red_nether_brick_stairs": {
-        "upside_down_bit": false,
-        "weirdo_direction": 3
+        "upside_down_bit": true,
+        "weirdo_direction": 1
     },
     "minecraft:chiseled_nether_bricks": [],
     "minecraft:cracked_nether_bricks": [],
     "minecraft:portal": {
-        "portal_axis": "x"
+        "portal_axis": "z"
     },
     "minecraft:netherreactor": [],
     "minecraft:nether_wart_block": [],
     "minecraft:nether_wart": {
-        "age": 0
+        "age": 3
     },
     "minecraft:netherrack": [],
     "minecraft:noteblock": [],
@@ -311,39 +371,39 @@
     "minecraft:packed_ice": [],
     "minecraft:podzol": [],
     "minecraft:potatoes": {
-        "growth": 0
+        "growth": 7
     },
     "minecraft:golden_rail": {
-        "rail_data_bit": false,
-        "rail_direction": 0
+        "rail_data_bit": true,
+        "rail_direction": 5
     },
     "minecraft:prismarine": [],
     "minecraft:dark_prismarine": [],
     "minecraft:prismarine_bricks": [],
     "minecraft:prismarine_bricks_stairs": {
-        "upside_down_bit": false,
-        "weirdo_direction": 3
+        "upside_down_bit": true,
+        "weirdo_direction": 1
     },
     "minecraft:dark_prismarine_stairs": {
-        "upside_down_bit": false,
-        "weirdo_direction": 3
+        "upside_down_bit": true,
+        "weirdo_direction": 1
     },
     "minecraft:prismarine_stairs": {
-        "upside_down_bit": false,
-        "weirdo_direction": 3
+        "upside_down_bit": true,
+        "weirdo_direction": 1
     },
     "minecraft:pumpkin": {
         "minecraft:cardinal_direction": "south"
     },
     "minecraft:carved_pumpkin": {
-        "minecraft:cardinal_direction": "north"
+        "minecraft:cardinal_direction": "west"
     },
     "minecraft:lit_pumpkin": {
-        "minecraft:cardinal_direction": "north"
+        "minecraft:cardinal_direction": "west"
     },
     "minecraft:pumpkin_stem": {
-        "facing_direction": 0,
-        "growth": 0
+        "facing_direction": 5,
+        "growth": 7
     },
     "minecraft:purpur_block": {
         "pillar_axis": "y"
@@ -352,8 +412,8 @@
         "pillar_axis": "y"
     },
     "minecraft:purpur_stairs": {
-        "upside_down_bit": false,
-        "weirdo_direction": 3
+        "upside_down_bit": true,
+        "weirdo_direction": 1
     },
     "minecraft:quartz_block": {
         "pillar_axis": "y"
@@ -369,53 +429,85 @@
     },
     "minecraft:quartz_bricks": [],
     "minecraft:quartz_stairs": {
-        "upside_down_bit": false,
-        "weirdo_direction": 3
+        "upside_down_bit": true,
+        "weirdo_direction": 1
     },
     "minecraft:smooth_quartz_stairs": {
-        "upside_down_bit": false,
-        "weirdo_direction": 3
+        "upside_down_bit": true,
+        "weirdo_direction": 1
     },
     "minecraft:rail": {
-        "rail_direction": 0
+        "rail_direction": 9
     },
     "minecraft:red_mushroom": [],
     "minecraft:redstone_block": [],
     "minecraft:unpowered_comparator": {
-        "minecraft:cardinal_direction": "north",
+        "minecraft:cardinal_direction": "west",
         "output_lit_bit": false,
-        "output_subtract_bit": false
+        "output_subtract_bit": true
+    },
+    "minecraft:powered_comparator": {
+        "minecraft:cardinal_direction": "west",
+        "output_lit_bit": true,
+        "output_subtract_bit": true
     },
     "minecraft:redstone_lamp": [],
+    "minecraft:lit_redstone_lamp": [],
     "minecraft:unpowered_repeater": {
-        "minecraft:cardinal_direction": "north",
-        "repeater_delay": 0
+        "minecraft:cardinal_direction": "west",
+        "repeater_delay": 3
+    },
+    "minecraft:powered_repeater": {
+        "minecraft:cardinal_direction": "west",
+        "repeater_delay": 3
+    },
+    "minecraft:unlit_redstone_torch": {
+        "torch_facing_direction": "west"
     },
     "minecraft:redstone_torch": {
-        "torch_facing_direction": "top"
+        "torch_facing_direction": "west"
     },
     "minecraft:redstone_wire": {
-        "redstone_signal": 0
+        "redstone_signal": 15
     },
     "minecraft:reserved6": [],
     "minecraft:sand": [],
     "minecraft:red_sand": [],
     "minecraft:sea_lantern": [],
     "minecraft:sea_pickle": {
-        "cluster_count": 0,
-        "dead_bit": true
+        "cluster_count": 3,
+        "dead_bit": false
+    },
+    "minecraft:creeper_head": {
+        "facing_direction": 5
+    },
+    "minecraft:dragon_head": {
+        "facing_direction": 5
+    },
+    "minecraft:piglin_head": {
+        "facing_direction": 5
+    },
+    "minecraft:player_head": {
+        "facing_direction": 5
     },
     "minecraft:skeleton_skull": {
-        "facing_direction": 2
+        "facing_direction": 5
+    },
+    "minecraft:wither_skeleton_skull": {
+        "facing_direction": 5
+    },
+    "minecraft:zombie_head": {
+        "facing_direction": 5
     },
     "minecraft:slime": [],
     "minecraft:snow": [],
     "minecraft:snow_layer": {
         "covered_bit": false,
-        "height": 0
+        "height": 7
     },
     "minecraft:soul_sand": [],
     "minecraft:sponge": [],
+    "minecraft:wet_sponge": [],
     "minecraft:undyed_shulker_box": [],
     "minecraft:stone": [],
     "minecraft:andesite": [],
@@ -435,398 +527,686 @@
     "minecraft:infested_cracked_stone_bricks": [],
     "minecraft:infested_chiseled_stone_bricks": [],
     "minecraft:normal_stone_stairs": {
-        "upside_down_bit": false,
-        "weirdo_direction": 3
+        "upside_down_bit": true,
+        "weirdo_direction": 1
     },
     "minecraft:smooth_stone": [],
     "minecraft:andesite_stairs": {
-        "upside_down_bit": false,
-        "weirdo_direction": 3
+        "upside_down_bit": true,
+        "weirdo_direction": 1
     },
     "minecraft:diorite_stairs": {
-        "upside_down_bit": false,
-        "weirdo_direction": 3
+        "upside_down_bit": true,
+        "weirdo_direction": 1
     },
     "minecraft:granite_stairs": {
-        "upside_down_bit": false,
-        "weirdo_direction": 3
+        "upside_down_bit": true,
+        "weirdo_direction": 1
     },
     "minecraft:polished_andesite_stairs": {
-        "upside_down_bit": false,
-        "weirdo_direction": 3
+        "upside_down_bit": true,
+        "weirdo_direction": 1
     },
     "minecraft:polished_diorite_stairs": {
-        "upside_down_bit": false,
-        "weirdo_direction": 3
+        "upside_down_bit": true,
+        "weirdo_direction": 1
     },
     "minecraft:polished_granite_stairs": {
-        "upside_down_bit": false,
-        "weirdo_direction": 3
+        "upside_down_bit": true,
+        "weirdo_direction": 1
     },
     "minecraft:stone_brick_stairs": {
-        "upside_down_bit": false,
-        "weirdo_direction": 3
+        "upside_down_bit": true,
+        "weirdo_direction": 1
     },
     "minecraft:mossy_stone_brick_stairs": {
-        "upside_down_bit": false,
-        "weirdo_direction": 3
+        "upside_down_bit": true,
+        "weirdo_direction": 1
     },
     "minecraft:stone_button": {
-        "button_pressed_bit": false,
-        "facing_direction": 0
+        "button_pressed_bit": true,
+        "facing_direction": 5
     },
     "minecraft:stonecutter_block": {
-        "minecraft:cardinal_direction": "north"
+        "minecraft:cardinal_direction": "west"
     },
     "minecraft:stone_pressure_plate": {
-        "redstone_signal": 0
+        "redstone_signal": 15
     },
     "minecraft:brick_slab": {
+        "minecraft:vertical_half": "top"
+    },
+    "minecraft:brick_double_slab": {
         "minecraft:vertical_half": "bottom"
     },
     "minecraft:cobblestone_slab": {
+        "minecraft:vertical_half": "top"
+    },
+    "minecraft:cobblestone_double_slab": {
         "minecraft:vertical_half": "bottom"
     },
     "minecraft:petrified_oak_slab": {
+        "minecraft:vertical_half": "top"
+    },
+    "minecraft:petrified_oak_double_slab": {
         "minecraft:vertical_half": "bottom"
     },
     "minecraft:nether_brick_slab": {
+        "minecraft:vertical_half": "top"
+    },
+    "minecraft:nether_brick_double_slab": {
         "minecraft:vertical_half": "bottom"
     },
     "minecraft:quartz_slab": {
+        "minecraft:vertical_half": "top"
+    },
+    "minecraft:quartz_double_slab": {
         "minecraft:vertical_half": "bottom"
     },
     "minecraft:sandstone_slab": {
+        "minecraft:vertical_half": "top"
+    },
+    "minecraft:sandstone_double_slab": {
         "minecraft:vertical_half": "bottom"
     },
     "minecraft:smooth_stone_slab": {
+        "minecraft:vertical_half": "top"
+    },
+    "minecraft:smooth_stone_double_slab": {
         "minecraft:vertical_half": "bottom"
     },
     "minecraft:stone_brick_slab": {
+        "minecraft:vertical_half": "top"
+    },
+    "minecraft:stone_brick_double_slab": {
         "minecraft:vertical_half": "bottom"
     },
     "minecraft:red_nether_brick_slab": {
+        "minecraft:vertical_half": "top"
+    },
+    "minecraft:red_nether_brick_double_slab": {
         "minecraft:vertical_half": "bottom"
     },
     "minecraft:red_sandstone_slab": {
+        "minecraft:vertical_half": "top"
+    },
+    "minecraft:red_sandstone_double_slab": {
         "minecraft:vertical_half": "bottom"
     },
     "minecraft:smooth_sandstone_slab": {
+        "minecraft:vertical_half": "top"
+    },
+    "minecraft:smooth_sandstone_double_slab": {
         "minecraft:vertical_half": "bottom"
     },
     "minecraft:cut_red_sandstone_slab": {
+        "minecraft:vertical_half": "top"
+    },
+    "minecraft:cut_red_sandstone_double_slab": {
         "minecraft:vertical_half": "bottom"
     },
     "minecraft:cut_sandstone_slab": {
+        "minecraft:vertical_half": "top"
+    },
+    "minecraft:cut_sandstone_double_slab": {
         "minecraft:vertical_half": "bottom"
     },
     "minecraft:mossy_cobblestone_slab": {
+        "minecraft:vertical_half": "top"
+    },
+    "minecraft:mossy_cobblestone_double_slab": {
         "minecraft:vertical_half": "bottom"
     },
     "minecraft:purpur_slab": {
+        "minecraft:vertical_half": "top"
+    },
+    "minecraft:purpur_double_slab": {
         "minecraft:vertical_half": "bottom"
     },
     "minecraft:smooth_red_sandstone_slab": {
+        "minecraft:vertical_half": "top"
+    },
+    "minecraft:smooth_red_sandstone_double_slab": {
         "minecraft:vertical_half": "bottom"
     },
     "minecraft:smooth_quartz_slab": {
+        "minecraft:vertical_half": "top"
+    },
+    "minecraft:smooth_quartz_double_slab": {
         "minecraft:vertical_half": "bottom"
     },
     "minecraft:normal_stone_slab": {
+        "minecraft:vertical_half": "top"
+    },
+    "minecraft:normal_stone_double_slab": {
         "minecraft:vertical_half": "bottom"
     },
     "minecraft:end_stone_brick_slab": {
+        "minecraft:vertical_half": "top"
+    },
+    "minecraft:end_stone_brick_double_slab": {
         "minecraft:vertical_half": "bottom"
     },
     "minecraft:dark_prismarine_slab": {
+        "minecraft:vertical_half": "top"
+    },
+    "minecraft:dark_prismarine_double_slab": {
         "minecraft:vertical_half": "bottom"
     },
     "minecraft:prismarine_slab": {
+        "minecraft:vertical_half": "top"
+    },
+    "minecraft:prismarine_double_slab": {
         "minecraft:vertical_half": "bottom"
     },
     "minecraft:prismarine_brick_slab": {
+        "minecraft:vertical_half": "top"
+    },
+    "minecraft:prismarine_brick_double_slab": {
         "minecraft:vertical_half": "bottom"
     },
     "minecraft:andesite_slab": {
+        "minecraft:vertical_half": "top"
+    },
+    "minecraft:andesite_double_slab": {
         "minecraft:vertical_half": "bottom"
     },
     "minecraft:diorite_slab": {
+        "minecraft:vertical_half": "top"
+    },
+    "minecraft:diorite_double_slab": {
         "minecraft:vertical_half": "bottom"
     },
     "minecraft:granite_slab": {
+        "minecraft:vertical_half": "top"
+    },
+    "minecraft:granite_double_slab": {
         "minecraft:vertical_half": "bottom"
     },
     "minecraft:polished_andesite_slab": {
+        "minecraft:vertical_half": "top"
+    },
+    "minecraft:polished_andesite_double_slab": {
         "minecraft:vertical_half": "bottom"
     },
     "minecraft:polished_diorite_slab": {
+        "minecraft:vertical_half": "top"
+    },
+    "minecraft:polished_diorite_double_slab": {
         "minecraft:vertical_half": "bottom"
     },
     "minecraft:polished_granite_slab": {
+        "minecraft:vertical_half": "top"
+    },
+    "minecraft:polished_granite_double_slab": {
         "minecraft:vertical_half": "bottom"
     },
     "minecraft:mossy_stone_brick_slab": {
+        "minecraft:vertical_half": "top"
+    },
+    "minecraft:mossy_stone_brick_double_slab": {
         "minecraft:vertical_half": "bottom"
     },
     "minecraft:stonecutter": [],
     "minecraft:reeds": {
-        "age": 0
+        "age": 15
     },
     "minecraft:sweet_berry_bush": {
-        "growth": 0
+        "growth": 3
     },
     "minecraft:tnt": {
-        "explode_bit": false
+        "explode_bit": true
+    },
+    "minecraft:underwater_tnt": {
+        "explode_bit": true
     },
     "minecraft:fern": [],
     "minecraft:short_grass": [],
     "minecraft:colored_torch_blue": {
-        "torch_facing_direction": "top"
+        "torch_facing_direction": "west"
     },
     "minecraft:copper_torch": {
-        "torch_facing_direction": "top"
+        "torch_facing_direction": "west"
     },
     "minecraft:colored_torch_purple": {
-        "torch_facing_direction": "top"
+        "torch_facing_direction": "west"
     },
     "minecraft:colored_torch_red": {
-        "torch_facing_direction": "top"
+        "torch_facing_direction": "west"
     },
     "minecraft:colored_torch_green": {
-        "torch_facing_direction": "top"
+        "torch_facing_direction": "west"
     },
     "minecraft:torch": {
-        "torch_facing_direction": "top"
+        "torch_facing_direction": "west"
     },
     "minecraft:trapped_chest": {
-        "minecraft:cardinal_direction": "north"
+        "minecraft:cardinal_direction": "west"
     },
     "minecraft:trip_wire": {
-        "attached_bit": false,
-        "disarmed_bit": false,
-        "powered_bit": false,
-        "suspended_bit": false
+        "attached_bit": true,
+        "disarmed_bit": true,
+        "powered_bit": true,
+        "suspended_bit": true
     },
     "minecraft:tripwire_hook": {
-        "attached_bit": false,
-        "direction": 2,
-        "powered_bit": false
+        "attached_bit": true,
+        "direction": 1,
+        "powered_bit": true
     },
     "minecraft:underwater_torch": {
-        "torch_facing_direction": "top"
+        "torch_facing_direction": "west"
     },
     "minecraft:vine": {
-        "vine_direction_bits": 0
+        "vine_direction_bits": 15
     },
     "minecraft:flowing_water": {
-        "liquid_depth": 0
+        "liquid_depth": 15
+    },
+    "minecraft:water": {
+        "liquid_depth": 15
     },
     "minecraft:waterlily": [],
     "minecraft:heavy_weighted_pressure_plate": {
-        "redstone_signal": 0
+        "redstone_signal": 15
     },
     "minecraft:light_weighted_pressure_plate": {
-        "redstone_signal": 0
+        "redstone_signal": 15
     },
     "minecraft:wheat": {
-        "growth": 0
+        "growth": 7
     },
     "minecraft:oak_sapling": {
-        "age_bit": false
+        "age_bit": true
     },
     "minecraft:spruce_sapling": {
-        "age_bit": false
+        "age_bit": true
     },
     "minecraft:birch_sapling": {
-        "age_bit": false
+        "age_bit": true
     },
     "minecraft:jungle_sapling": {
-        "age_bit": false
+        "age_bit": true
     },
     "minecraft:acacia_sapling": {
-        "age_bit": false
+        "age_bit": true
     },
     "minecraft:dark_oak_sapling": {
-        "age_bit": false
+        "age_bit": true
     },
     "minecraft:oak_leaves": {
-        "persistent_bit": false,
-        "update_bit": false
+        "persistent_bit": true,
+        "update_bit": true
     },
     "minecraft:spruce_leaves": {
-        "persistent_bit": false,
-        "update_bit": false
+        "persistent_bit": true,
+        "update_bit": true
     },
     "minecraft:birch_leaves": {
-        "persistent_bit": false,
-        "update_bit": false
+        "persistent_bit": true,
+        "update_bit": true
     },
     "minecraft:jungle_leaves": {
-        "persistent_bit": false,
-        "update_bit": false
+        "persistent_bit": true,
+        "update_bit": true
     },
     "minecraft:acacia_leaves": {
-        "persistent_bit": false,
-        "update_bit": false
+        "persistent_bit": true,
+        "update_bit": true
     },
     "minecraft:dark_oak_leaves": {
-        "persistent_bit": false,
-        "update_bit": false
+        "persistent_bit": true,
+        "update_bit": true
     },
     "minecraft:mangrove_leaves": {
-        "persistent_bit": false,
-        "update_bit": false
+        "persistent_bit": true,
+        "update_bit": true
     },
     "minecraft:azalea_leaves": {
-        "persistent_bit": false,
-        "update_bit": false
+        "persistent_bit": true,
+        "update_bit": true
     },
     "minecraft:azalea_leaves_flowered": {
-        "persistent_bit": false,
-        "update_bit": false
+        "persistent_bit": true,
+        "update_bit": true
     },
     "minecraft:cherry_leaves": {
-        "persistent_bit": false,
-        "update_bit": false
+        "persistent_bit": true,
+        "update_bit": true
     },
     "minecraft:pale_oak_leaves": {
-        "persistent_bit": false,
-        "update_bit": false
+        "persistent_bit": true,
+        "update_bit": true
     },
     "minecraft:red_sandstone_stairs": {
-        "upside_down_bit": false,
-        "weirdo_direction": 3
+        "upside_down_bit": true,
+        "weirdo_direction": 1
     },
     "minecraft:smooth_red_sandstone_stairs": {
-        "upside_down_bit": false,
-        "weirdo_direction": 3
+        "upside_down_bit": true,
+        "weirdo_direction": 1
     },
     "minecraft:red_sandstone": [],
     "minecraft:chiseled_red_sandstone": [],
     "minecraft:cut_red_sandstone": [],
     "minecraft:smooth_red_sandstone": [],
     "minecraft:sandstone_stairs": {
-        "upside_down_bit": false,
-        "weirdo_direction": 3
+        "upside_down_bit": true,
+        "weirdo_direction": 1
     },
     "minecraft:smooth_sandstone_stairs": {
-        "upside_down_bit": false,
-        "weirdo_direction": 3
+        "upside_down_bit": true,
+        "weirdo_direction": 1
     },
     "minecraft:sandstone": [],
     "minecraft:chiseled_sandstone": [],
     "minecraft:cut_sandstone": [],
     "minecraft:smooth_sandstone": [],
-    "minecraft:white_glazed_terracotta": {
-        "facing_direction": 2
+    "minecraft:black_glazed_terracotta": {
+        "facing_direction": 4
     },
+    "minecraft:blue_glazed_terracotta": {
+        "facing_direction": 4
+    },
+    "minecraft:brown_glazed_terracotta": {
+        "facing_direction": 4
+    },
+    "minecraft:cyan_glazed_terracotta": {
+        "facing_direction": 4
+    },
+    "minecraft:gray_glazed_terracotta": {
+        "facing_direction": 4
+    },
+    "minecraft:green_glazed_terracotta": {
+        "facing_direction": 4
+    },
+    "minecraft:light_blue_glazed_terracotta": {
+        "facing_direction": 4
+    },
+    "minecraft:silver_glazed_terracotta": {
+        "facing_direction": 4
+    },
+    "minecraft:lime_glazed_terracotta": {
+        "facing_direction": 4
+    },
+    "minecraft:magenta_glazed_terracotta": {
+        "facing_direction": 4
+    },
+    "minecraft:orange_glazed_terracotta": {
+        "facing_direction": 4
+    },
+    "minecraft:pink_glazed_terracotta": {
+        "facing_direction": 4
+    },
+    "minecraft:purple_glazed_terracotta": {
+        "facing_direction": 4
+    },
+    "minecraft:red_glazed_terracotta": {
+        "facing_direction": 4
+    },
+    "minecraft:white_glazed_terracotta": {
+        "facing_direction": 4
+    },
+    "minecraft:yellow_glazed_terracotta": {
+        "facing_direction": 4
+    },
+    "minecraft:black_shulker_box": [],
+    "minecraft:blue_shulker_box": [],
+    "minecraft:brown_shulker_box": [],
+    "minecraft:cyan_shulker_box": [],
+    "minecraft:gray_shulker_box": [],
+    "minecraft:green_shulker_box": [],
+    "minecraft:light_blue_shulker_box": [],
+    "minecraft:light_gray_shulker_box": [],
+    "minecraft:lime_shulker_box": [],
+    "minecraft:magenta_shulker_box": [],
+    "minecraft:orange_shulker_box": [],
+    "minecraft:pink_shulker_box": [],
+    "minecraft:purple_shulker_box": [],
+    "minecraft:red_shulker_box": [],
     "minecraft:white_shulker_box": [],
+    "minecraft:yellow_shulker_box": [],
+    "minecraft:black_stained_glass": [],
+    "minecraft:blue_stained_glass": [],
+    "minecraft:brown_stained_glass": [],
+    "minecraft:cyan_stained_glass": [],
+    "minecraft:gray_stained_glass": [],
+    "minecraft:green_stained_glass": [],
+    "minecraft:light_blue_stained_glass": [],
+    "minecraft:light_gray_stained_glass": [],
+    "minecraft:lime_stained_glass": [],
+    "minecraft:magenta_stained_glass": [],
+    "minecraft:orange_stained_glass": [],
+    "minecraft:pink_stained_glass": [],
+    "minecraft:purple_stained_glass": [],
+    "minecraft:red_stained_glass": [],
     "minecraft:white_stained_glass": [],
+    "minecraft:yellow_stained_glass": [],
+    "minecraft:black_stained_glass_pane": [],
+    "minecraft:blue_stained_glass_pane": [],
+    "minecraft:brown_stained_glass_pane": [],
+    "minecraft:cyan_stained_glass_pane": [],
+    "minecraft:gray_stained_glass_pane": [],
+    "minecraft:green_stained_glass_pane": [],
+    "minecraft:light_blue_stained_glass_pane": [],
+    "minecraft:light_gray_stained_glass_pane": [],
+    "minecraft:lime_stained_glass_pane": [],
+    "minecraft:magenta_stained_glass_pane": [],
+    "minecraft:orange_stained_glass_pane": [],
+    "minecraft:pink_stained_glass_pane": [],
+    "minecraft:purple_stained_glass_pane": [],
+    "minecraft:red_stained_glass_pane": [],
     "minecraft:white_stained_glass_pane": [],
+    "minecraft:yellow_stained_glass_pane": [],
+    "minecraft:black_terracotta": [],
+    "minecraft:blue_terracotta": [],
+    "minecraft:brown_terracotta": [],
+    "minecraft:cyan_terracotta": [],
+    "minecraft:gray_terracotta": [],
+    "minecraft:green_terracotta": [],
+    "minecraft:light_blue_terracotta": [],
+    "minecraft:light_gray_terracotta": [],
+    "minecraft:lime_terracotta": [],
+    "minecraft:magenta_terracotta": [],
+    "minecraft:orange_terracotta": [],
+    "minecraft:pink_terracotta": [],
+    "minecraft:purple_terracotta": [],
+    "minecraft:red_terracotta": [],
     "minecraft:white_terracotta": [],
+    "minecraft:yellow_terracotta": [],
+    "minecraft:hard_black_stained_glass": [],
+    "minecraft:hard_blue_stained_glass": [],
+    "minecraft:hard_brown_stained_glass": [],
+    "minecraft:hard_cyan_stained_glass": [],
+    "minecraft:hard_gray_stained_glass": [],
+    "minecraft:hard_green_stained_glass": [],
+    "minecraft:hard_light_blue_stained_glass": [],
+    "minecraft:hard_light_gray_stained_glass": [],
+    "minecraft:hard_lime_stained_glass": [],
+    "minecraft:hard_magenta_stained_glass": [],
+    "minecraft:hard_orange_stained_glass": [],
+    "minecraft:hard_pink_stained_glass": [],
+    "minecraft:hard_purple_stained_glass": [],
+    "minecraft:hard_red_stained_glass": [],
     "minecraft:hard_white_stained_glass": [],
+    "minecraft:hard_yellow_stained_glass": [],
+    "minecraft:hard_black_stained_glass_pane": [],
+    "minecraft:hard_blue_stained_glass_pane": [],
+    "minecraft:hard_brown_stained_glass_pane": [],
+    "minecraft:hard_cyan_stained_glass_pane": [],
+    "minecraft:hard_gray_stained_glass_pane": [],
+    "minecraft:hard_green_stained_glass_pane": [],
+    "minecraft:hard_light_blue_stained_glass_pane": [],
+    "minecraft:hard_light_gray_stained_glass_pane": [],
+    "minecraft:hard_lime_stained_glass_pane": [],
+    "minecraft:hard_magenta_stained_glass_pane": [],
+    "minecraft:hard_orange_stained_glass_pane": [],
+    "minecraft:hard_pink_stained_glass_pane": [],
+    "minecraft:hard_purple_stained_glass_pane": [],
+    "minecraft:hard_red_stained_glass_pane": [],
     "minecraft:hard_white_stained_glass_pane": [],
+    "minecraft:hard_yellow_stained_glass_pane": [],
+    "minecraft:black_carpet": [],
+    "minecraft:blue_carpet": [],
+    "minecraft:brown_carpet": [],
+    "minecraft:cyan_carpet": [],
+    "minecraft:gray_carpet": [],
+    "minecraft:green_carpet": [],
+    "minecraft:light_blue_carpet": [],
+    "minecraft:light_gray_carpet": [],
+    "minecraft:lime_carpet": [],
+    "minecraft:magenta_carpet": [],
+    "minecraft:orange_carpet": [],
+    "minecraft:pink_carpet": [],
+    "minecraft:purple_carpet": [],
+    "minecraft:red_carpet": [],
     "minecraft:white_carpet": [],
+    "minecraft:yellow_carpet": [],
+    "minecraft:black_concrete": [],
+    "minecraft:blue_concrete": [],
+    "minecraft:brown_concrete": [],
+    "minecraft:cyan_concrete": [],
+    "minecraft:gray_concrete": [],
+    "minecraft:green_concrete": [],
+    "minecraft:light_blue_concrete": [],
+    "minecraft:light_gray_concrete": [],
+    "minecraft:lime_concrete": [],
+    "minecraft:magenta_concrete": [],
+    "minecraft:orange_concrete": [],
+    "minecraft:pink_concrete": [],
+    "minecraft:purple_concrete": [],
+    "minecraft:red_concrete": [],
     "minecraft:white_concrete": [],
+    "minecraft:yellow_concrete": [],
+    "minecraft:black_concrete_powder": [],
+    "minecraft:blue_concrete_powder": [],
+    "minecraft:brown_concrete_powder": [],
+    "minecraft:cyan_concrete_powder": [],
+    "minecraft:gray_concrete_powder": [],
+    "minecraft:green_concrete_powder": [],
+    "minecraft:light_blue_concrete_powder": [],
+    "minecraft:light_gray_concrete_powder": [],
+    "minecraft:lime_concrete_powder": [],
+    "minecraft:magenta_concrete_powder": [],
+    "minecraft:orange_concrete_powder": [],
+    "minecraft:pink_concrete_powder": [],
+    "minecraft:purple_concrete_powder": [],
+    "minecraft:red_concrete_powder": [],
     "minecraft:white_concrete_powder": [],
+    "minecraft:yellow_concrete_powder": [],
+    "minecraft:black_wool": [],
+    "minecraft:blue_wool": [],
+    "minecraft:brown_wool": [],
+    "minecraft:cyan_wool": [],
+    "minecraft:gray_wool": [],
+    "minecraft:green_wool": [],
+    "minecraft:light_blue_wool": [],
+    "minecraft:light_gray_wool": [],
+    "minecraft:lime_wool": [],
+    "minecraft:magenta_wool": [],
+    "minecraft:orange_wool": [],
+    "minecraft:pink_wool": [],
+    "minecraft:purple_wool": [],
+    "minecraft:red_wool": [],
     "minecraft:white_wool": [],
+    "minecraft:yellow_wool": [],
     "minecraft:end_stone_brick_wall": {
-        "wall_connection_type_east": "none",
-        "wall_connection_type_north": "none",
-        "wall_connection_type_south": "none",
-        "wall_connection_type_west": "none",
-        "wall_post_bit": false
+        "wall_connection_type_east": "tall",
+        "wall_connection_type_north": "tall",
+        "wall_connection_type_south": "tall",
+        "wall_connection_type_west": "tall",
+        "wall_post_bit": true
     },
     "minecraft:cobblestone_wall": {
-        "wall_connection_type_east": "none",
-        "wall_connection_type_north": "none",
-        "wall_connection_type_south": "none",
-        "wall_connection_type_west": "none",
-        "wall_post_bit": false
+        "wall_connection_type_east": "tall",
+        "wall_connection_type_north": "tall",
+        "wall_connection_type_south": "tall",
+        "wall_connection_type_west": "tall",
+        "wall_post_bit": true
     },
     "minecraft:brick_wall": {
-        "wall_connection_type_east": "none",
-        "wall_connection_type_north": "none",
-        "wall_connection_type_south": "none",
-        "wall_connection_type_west": "none",
-        "wall_post_bit": false
+        "wall_connection_type_east": "tall",
+        "wall_connection_type_north": "tall",
+        "wall_connection_type_south": "tall",
+        "wall_connection_type_west": "tall",
+        "wall_post_bit": true
     },
     "minecraft:mossy_cobblestone_wall": {
-        "wall_connection_type_east": "none",
-        "wall_connection_type_north": "none",
-        "wall_connection_type_south": "none",
-        "wall_connection_type_west": "none",
-        "wall_post_bit": false
+        "wall_connection_type_east": "tall",
+        "wall_connection_type_north": "tall",
+        "wall_connection_type_south": "tall",
+        "wall_connection_type_west": "tall",
+        "wall_post_bit": true
     },
     "minecraft:nether_brick_wall": {
-        "wall_connection_type_east": "none",
-        "wall_connection_type_north": "none",
-        "wall_connection_type_south": "none",
-        "wall_connection_type_west": "none",
-        "wall_post_bit": false
+        "wall_connection_type_east": "tall",
+        "wall_connection_type_north": "tall",
+        "wall_connection_type_south": "tall",
+        "wall_connection_type_west": "tall",
+        "wall_post_bit": true
     },
     "minecraft:red_nether_brick_wall": {
-        "wall_connection_type_east": "none",
-        "wall_connection_type_north": "none",
-        "wall_connection_type_south": "none",
-        "wall_connection_type_west": "none",
-        "wall_post_bit": false
+        "wall_connection_type_east": "tall",
+        "wall_connection_type_north": "tall",
+        "wall_connection_type_south": "tall",
+        "wall_connection_type_west": "tall",
+        "wall_post_bit": true
     },
     "minecraft:stone_brick_wall": {
-        "wall_connection_type_east": "none",
-        "wall_connection_type_north": "none",
-        "wall_connection_type_south": "none",
-        "wall_connection_type_west": "none",
-        "wall_post_bit": false
+        "wall_connection_type_east": "tall",
+        "wall_connection_type_north": "tall",
+        "wall_connection_type_south": "tall",
+        "wall_connection_type_west": "tall",
+        "wall_post_bit": true
     },
     "minecraft:mossy_stone_brick_wall": {
-        "wall_connection_type_east": "none",
-        "wall_connection_type_north": "none",
-        "wall_connection_type_south": "none",
-        "wall_connection_type_west": "none",
-        "wall_post_bit": false
+        "wall_connection_type_east": "tall",
+        "wall_connection_type_north": "tall",
+        "wall_connection_type_south": "tall",
+        "wall_connection_type_west": "tall",
+        "wall_post_bit": true
     },
     "minecraft:granite_wall": {
-        "wall_connection_type_east": "none",
-        "wall_connection_type_north": "none",
-        "wall_connection_type_south": "none",
-        "wall_connection_type_west": "none",
-        "wall_post_bit": false
+        "wall_connection_type_east": "tall",
+        "wall_connection_type_north": "tall",
+        "wall_connection_type_south": "tall",
+        "wall_connection_type_west": "tall",
+        "wall_post_bit": true
     },
     "minecraft:diorite_wall": {
-        "wall_connection_type_east": "none",
-        "wall_connection_type_north": "none",
-        "wall_connection_type_south": "none",
-        "wall_connection_type_west": "none",
-        "wall_post_bit": false
+        "wall_connection_type_east": "tall",
+        "wall_connection_type_north": "tall",
+        "wall_connection_type_south": "tall",
+        "wall_connection_type_west": "tall",
+        "wall_post_bit": true
     },
     "minecraft:andesite_wall": {
-        "wall_connection_type_east": "none",
-        "wall_connection_type_north": "none",
-        "wall_connection_type_south": "none",
-        "wall_connection_type_west": "none",
-        "wall_post_bit": false
+        "wall_connection_type_east": "tall",
+        "wall_connection_type_north": "tall",
+        "wall_connection_type_south": "tall",
+        "wall_connection_type_west": "tall",
+        "wall_post_bit": true
     },
     "minecraft:prismarine_wall": {
-        "wall_connection_type_east": "none",
-        "wall_connection_type_north": "none",
-        "wall_connection_type_south": "none",
-        "wall_connection_type_west": "none",
-        "wall_post_bit": false
+        "wall_connection_type_east": "tall",
+        "wall_connection_type_north": "tall",
+        "wall_connection_type_south": "tall",
+        "wall_connection_type_west": "tall",
+        "wall_post_bit": true
     },
     "minecraft:red_sandstone_wall": {
-        "wall_connection_type_east": "none",
-        "wall_connection_type_north": "none",
-        "wall_connection_type_south": "none",
-        "wall_connection_type_west": "none",
-        "wall_post_bit": false
+        "wall_connection_type_east": "tall",
+        "wall_connection_type_north": "tall",
+        "wall_connection_type_south": "tall",
+        "wall_connection_type_west": "tall",
+        "wall_post_bit": true
     },
     "minecraft:sandstone_wall": {
-        "wall_connection_type_east": "none",
-        "wall_connection_type_north": "none",
-        "wall_connection_type_south": "none",
-        "wall_connection_type_west": "none",
-        "wall_post_bit": false
+        "wall_connection_type_east": "tall",
+        "wall_connection_type_north": "tall",
+        "wall_connection_type_south": "tall",
+        "wall_connection_type_west": "tall",
+        "wall_post_bit": true
     },
     "minecraft:element_0": [],
     "minecraft:element_1": [],
@@ -948,33 +1328,96 @@
     "minecraft:element_117": [],
     "minecraft:element_118": [],
     "minecraft:compound_creator": {
-        "direction": 0
+        "direction": 3
     },
     "minecraft:element_constructor": {
-        "direction": 0
+        "direction": 3
     },
     "minecraft:lab_table": {
-        "direction": 0
+        "direction": 3
     },
     "minecraft:material_reducer": {
-        "direction": 0
+        "direction": 3
     },
     "minecraft:chemical_heat": [],
     "minecraft:brown_mushroom_block": {
-        "huge_mushroom_bits": 14
+        "huge_mushroom_bits": 0
     },
     "minecraft:red_mushroom_block": {
-        "huge_mushroom_bits": 14
+        "huge_mushroom_bits": 0
     },
     "minecraft:mushroom_stem": {
         "huge_mushroom_bits": 15
     },
+    "minecraft:brain_coral": [],
+    "minecraft:bubble_coral": [],
+    "minecraft:fire_coral": [],
+    "minecraft:horn_coral": [],
     "minecraft:tube_coral": [],
+    "minecraft:dead_brain_coral": [],
+    "minecraft:dead_bubble_coral": [],
+    "minecraft:dead_fire_coral": [],
+    "minecraft:dead_horn_coral": [],
+    "minecraft:dead_tube_coral": [],
+    "minecraft:brain_coral_fan": {
+        "coral_fan_direction": 1
+    },
+    "minecraft:bubble_coral_fan": {
+        "coral_fan_direction": 1
+    },
+    "minecraft:fire_coral_fan": {
+        "coral_fan_direction": 1
+    },
+    "minecraft:horn_coral_fan": {
+        "coral_fan_direction": 1
+    },
     "minecraft:tube_coral_fan": {
-        "coral_fan_direction": 0
+        "coral_fan_direction": 1
+    },
+    "minecraft:dead_brain_coral_fan": {
+        "coral_fan_direction": 1
+    },
+    "minecraft:dead_bubble_coral_fan": {
+        "coral_fan_direction": 1
+    },
+    "minecraft:dead_fire_coral_fan": {
+        "coral_fan_direction": 1
+    },
+    "minecraft:dead_horn_coral_fan": {
+        "coral_fan_direction": 1
+    },
+    "minecraft:dead_tube_coral_fan": {
+        "coral_fan_direction": 1
+    },
+    "minecraft:brain_coral_wall_fan": {
+        "coral_direction": 0
+    },
+    "minecraft:bubble_coral_wall_fan": {
+        "coral_direction": 0
+    },
+    "minecraft:fire_coral_wall_fan": {
+        "coral_direction": 0
+    },
+    "minecraft:horn_coral_wall_fan": {
+        "coral_direction": 0
     },
     "minecraft:tube_coral_wall_fan": {
-        "coral_direction": 2
+        "coral_direction": 0
+    },
+    "minecraft:dead_brain_coral_wall_fan": {
+        "coral_direction": 0
+    },
+    "minecraft:dead_bubble_coral_wall_fan": {
+        "coral_direction": 0
+    },
+    "minecraft:dead_fire_coral_wall_fan": {
+        "coral_direction": 0
+    },
+    "minecraft:dead_horn_coral_wall_fan": {
+        "coral_direction": 0
+    },
+    "minecraft:dead_tube_coral_wall_fan": {
+        "coral_direction": 0
     },
     "minecraft:mangrove_roots": [],
     "minecraft:muddy_mangrove_roots": {
@@ -983,9 +1426,30 @@
     "minecraft:ochre_froglight": {
         "pillar_axis": "y"
     },
+    "minecraft:pearlescent_froglight": {
+        "pillar_axis": "y"
+    },
+    "minecraft:verdant_froglight": {
+        "pillar_axis": "y"
+    },
     "minecraft:sculk": [],
     "minecraft:reinforced_deepslate": [],
     "minecraft:cactus_flower": [],
+    "minecraft:light_block_0": [],
+    "minecraft:light_block_1": [],
+    "minecraft:light_block_2": [],
+    "minecraft:light_block_3": [],
+    "minecraft:light_block_4": [],
+    "minecraft:light_block_5": [],
+    "minecraft:light_block_6": [],
+    "minecraft:light_block_7": [],
+    "minecraft:light_block_8": [],
+    "minecraft:light_block_9": [],
+    "minecraft:light_block_10": [],
+    "minecraft:light_block_11": [],
+    "minecraft:light_block_12": [],
+    "minecraft:light_block_13": [],
+    "minecraft:light_block_14": [],
     "minecraft:light_block_15": [],
     "minecraft:structure_void": [],
     "minecraft:wither_rose": [],
@@ -1001,61 +1465,70 @@
     "minecraft:smooth_basalt": [],
     "minecraft:blackstone": [],
     "minecraft:blackstone_slab": {
+        "minecraft:vertical_half": "top"
+    },
+    "minecraft:blackstone_double_slab": {
         "minecraft:vertical_half": "bottom"
     },
     "minecraft:blackstone_stairs": {
-        "upside_down_bit": false,
-        "weirdo_direction": 3
+        "upside_down_bit": true,
+        "weirdo_direction": 1
     },
     "minecraft:blackstone_wall": {
-        "wall_connection_type_east": "none",
-        "wall_connection_type_north": "none",
-        "wall_connection_type_south": "none",
-        "wall_connection_type_west": "none",
-        "wall_post_bit": false
+        "wall_connection_type_east": "tall",
+        "wall_connection_type_north": "tall",
+        "wall_connection_type_south": "tall",
+        "wall_connection_type_west": "tall",
+        "wall_post_bit": true
     },
     "minecraft:gilded_blackstone": [],
     "minecraft:polished_blackstone": [],
     "minecraft:polished_blackstone_button": {
-        "button_pressed_bit": false,
-        "facing_direction": 0
+        "button_pressed_bit": true,
+        "facing_direction": 5
     },
     "minecraft:polished_blackstone_pressure_plate": {
-        "redstone_signal": 0
+        "redstone_signal": 15
     },
     "minecraft:polished_blackstone_slab": {
+        "minecraft:vertical_half": "top"
+    },
+    "minecraft:polished_blackstone_double_slab": {
         "minecraft:vertical_half": "bottom"
     },
     "minecraft:polished_blackstone_stairs": {
-        "upside_down_bit": false,
-        "weirdo_direction": 3
+        "upside_down_bit": true,
+        "weirdo_direction": 1
     },
     "minecraft:polished_blackstone_wall": {
-        "wall_connection_type_east": "none",
-        "wall_connection_type_north": "none",
-        "wall_connection_type_south": "none",
-        "wall_connection_type_west": "none",
-        "wall_post_bit": false
+        "wall_connection_type_east": "tall",
+        "wall_connection_type_north": "tall",
+        "wall_connection_type_south": "tall",
+        "wall_connection_type_west": "tall",
+        "wall_post_bit": true
     },
     "minecraft:chiseled_polished_blackstone": [],
     "minecraft:polished_blackstone_bricks": [],
     "minecraft:polished_blackstone_brick_slab": {
+        "minecraft:vertical_half": "top"
+    },
+    "minecraft:polished_blackstone_brick_double_slab": {
         "minecraft:vertical_half": "bottom"
     },
     "minecraft:polished_blackstone_brick_stairs": {
-        "upside_down_bit": false,
-        "weirdo_direction": 3
+        "upside_down_bit": true,
+        "weirdo_direction": 1
     },
     "minecraft:polished_blackstone_brick_wall": {
-        "wall_connection_type_east": "none",
-        "wall_connection_type_north": "none",
-        "wall_connection_type_south": "none",
-        "wall_connection_type_west": "none",
-        "wall_post_bit": false
+        "wall_connection_type_east": "tall",
+        "wall_connection_type_north": "tall",
+        "wall_connection_type_south": "tall",
+        "wall_connection_type_west": "tall",
+        "wall_post_bit": true
     },
     "minecraft:cracked_polished_blackstone_bricks": [],
     "minecraft:soul_torch": {
-        "torch_facing_direction": "top"
+        "torch_facing_direction": "west"
     },
     "minecraft:soul_fire": {
         "age": 0
@@ -1065,29 +1538,59 @@
     "minecraft:warped_wart_block": [],
     "minecraft:crying_obsidian": [],
     "minecraft:twisting_vines": {
-        "twisting_vines_age": 0
+        "twisting_vines_age": 25
     },
     "minecraft:weeping_vines": {
-        "weeping_vines_age": 0
+        "weeping_vines_age": 25
     },
     "minecraft:crimson_roots": [],
     "minecraft:warped_roots": [],
     "minecraft:iron_chain": {
         "pillar_axis": "y"
     },
+    "minecraft:exposed_copper_chain": {
+        "pillar_axis": "y"
+    },
     "minecraft:copper_chain": {
         "pillar_axis": "y"
     },
+    "minecraft:oxidized_copper_chain": {
+        "pillar_axis": "y"
+    },
+    "minecraft:weathered_copper_chain": {
+        "pillar_axis": "y"
+    },
+    "minecraft:waxed_exposed_copper_chain": {
+        "pillar_axis": "y"
+    },
+    "minecraft:waxed_copper_chain": {
+        "pillar_axis": "y"
+    },
+    "minecraft:waxed_oxidized_copper_chain": {
+        "pillar_axis": "y"
+    },
+    "minecraft:waxed_weathered_copper_chain": {
+        "pillar_axis": "y"
+    },
     "minecraft:respawn_anchor": {
-        "respawn_anchor_charge": 0
+        "respawn_anchor_charge": 4
     },
     "minecraft:crimson_fungus": [],
     "minecraft:warped_fungus": [],
     "minecraft:nether_sprouts": [],
     "minecraft:amethyst_block": [],
     "minecraft:budding_amethyst": [],
+    "minecraft:small_amethyst_bud": {
+        "minecraft:block_face": "east"
+    },
+    "minecraft:medium_amethyst_bud": {
+        "minecraft:block_face": "east"
+    },
+    "minecraft:large_amethyst_bud": {
+        "minecraft:block_face": "east"
+    },
     "minecraft:amethyst_cluster": {
-        "minecraft:block_face": "down"
+        "minecraft:block_face": "east"
     },
     "minecraft:calcite": [],
     "minecraft:raw_copper_block": [],
@@ -1099,123 +1602,480 @@
     "minecraft:chiseled_deepslate": [],
     "minecraft:deepslate_bricks": [],
     "minecraft:deepslate_brick_slab": {
+        "minecraft:vertical_half": "top"
+    },
+    "minecraft:deepslate_brick_double_slab": {
         "minecraft:vertical_half": "bottom"
     },
     "minecraft:deepslate_brick_stairs": {
-        "upside_down_bit": false,
-        "weirdo_direction": 3
+        "upside_down_bit": true,
+        "weirdo_direction": 1
     },
     "minecraft:deepslate_brick_wall": {
-        "wall_connection_type_east": "none",
-        "wall_connection_type_north": "none",
-        "wall_connection_type_south": "none",
-        "wall_connection_type_west": "none",
-        "wall_post_bit": false
+        "wall_connection_type_east": "tall",
+        "wall_connection_type_north": "tall",
+        "wall_connection_type_south": "tall",
+        "wall_connection_type_west": "tall",
+        "wall_post_bit": true
     },
     "minecraft:cracked_deepslate_bricks": [],
     "minecraft:deepslate_tiles": [],
     "minecraft:deepslate_tile_slab": {
+        "minecraft:vertical_half": "top"
+    },
+    "minecraft:deepslate_tile_double_slab": {
         "minecraft:vertical_half": "bottom"
     },
     "minecraft:deepslate_tile_stairs": {
-        "upside_down_bit": false,
-        "weirdo_direction": 3
+        "upside_down_bit": true,
+        "weirdo_direction": 1
     },
     "minecraft:deepslate_tile_wall": {
-        "wall_connection_type_east": "none",
-        "wall_connection_type_north": "none",
-        "wall_connection_type_south": "none",
-        "wall_connection_type_west": "none",
-        "wall_post_bit": false
+        "wall_connection_type_east": "tall",
+        "wall_connection_type_north": "tall",
+        "wall_connection_type_south": "tall",
+        "wall_connection_type_west": "tall",
+        "wall_post_bit": true
     },
     "minecraft:cracked_deepslate_tiles": [],
     "minecraft:cobbled_deepslate": [],
     "minecraft:cobbled_deepslate_slab": {
+        "minecraft:vertical_half": "top"
+    },
+    "minecraft:cobbled_deepslate_double_slab": {
         "minecraft:vertical_half": "bottom"
     },
     "minecraft:cobbled_deepslate_stairs": {
-        "upside_down_bit": false,
-        "weirdo_direction": 3
+        "upside_down_bit": true,
+        "weirdo_direction": 1
     },
     "minecraft:cobbled_deepslate_wall": {
-        "wall_connection_type_east": "none",
-        "wall_connection_type_north": "none",
-        "wall_connection_type_south": "none",
-        "wall_connection_type_west": "none",
-        "wall_post_bit": false
+        "wall_connection_type_east": "tall",
+        "wall_connection_type_north": "tall",
+        "wall_connection_type_south": "tall",
+        "wall_connection_type_west": "tall",
+        "wall_post_bit": true
     },
     "minecraft:polished_deepslate": [],
     "minecraft:polished_deepslate_slab": {
+        "minecraft:vertical_half": "top"
+    },
+    "minecraft:polished_deepslate_double_slab": {
         "minecraft:vertical_half": "bottom"
     },
     "minecraft:polished_deepslate_stairs": {
-        "upside_down_bit": false,
-        "weirdo_direction": 3
+        "upside_down_bit": true,
+        "weirdo_direction": 1
     },
     "minecraft:polished_deepslate_wall": {
-        "wall_connection_type_east": "none",
-        "wall_connection_type_north": "none",
-        "wall_connection_type_south": "none",
-        "wall_connection_type_west": "none",
-        "wall_post_bit": false
+        "wall_connection_type_east": "tall",
+        "wall_connection_type_north": "tall",
+        "wall_connection_type_south": "tall",
+        "wall_connection_type_west": "tall",
+        "wall_post_bit": true
     },
     "minecraft:tinted_glass": [],
-    "minecraft:lightning_rod": {
-        "facing_direction": 0,
+    "minecraft:exposed_lightning_rod": {
+        "facing_direction": 5,
         "powered_bit": false
     },
+    "minecraft:lightning_rod": {
+        "facing_direction": 5,
+        "powered_bit": false
+    },
+    "minecraft:oxidized_lightning_rod": {
+        "facing_direction": 5,
+        "powered_bit": false
+    },
+    "minecraft:weathered_lightning_rod": {
+        "facing_direction": 5,
+        "powered_bit": false
+    },
+    "minecraft:waxed_exposed_lightning_rod": {
+        "facing_direction": 5,
+        "powered_bit": false
+    },
+    "minecraft:waxed_lightning_rod": {
+        "facing_direction": 5,
+        "powered_bit": false
+    },
+    "minecraft:waxed_oxidized_lightning_rod": {
+        "facing_direction": 5,
+        "powered_bit": false
+    },
+    "minecraft:waxed_weathered_lightning_rod": {
+        "facing_direction": 5,
+        "powered_bit": false
+    },
+    "minecraft:exposed_copper": [],
     "minecraft:copper_block": [],
+    "minecraft:oxidized_copper": [],
+    "minecraft:weathered_copper": [],
+    "minecraft:waxed_exposed_copper": [],
+    "minecraft:waxed_copper": [],
+    "minecraft:waxed_oxidized_copper": [],
+    "minecraft:waxed_weathered_copper": [],
+    "minecraft:exposed_chiseled_copper": [],
     "minecraft:chiseled_copper": [],
+    "minecraft:oxidized_chiseled_copper": [],
+    "minecraft:weathered_chiseled_copper": [],
+    "minecraft:waxed_exposed_chiseled_copper": [],
+    "minecraft:waxed_chiseled_copper": [],
+    "minecraft:waxed_oxidized_chiseled_copper": [],
+    "minecraft:waxed_weathered_chiseled_copper": [],
+    "minecraft:exposed_copper_grate": [],
     "minecraft:copper_grate": [],
+    "minecraft:oxidized_copper_grate": [],
+    "minecraft:weathered_copper_grate": [],
+    "minecraft:waxed_exposed_copper_grate": [],
+    "minecraft:waxed_copper_grate": [],
+    "minecraft:waxed_oxidized_copper_grate": [],
+    "minecraft:waxed_weathered_copper_grate": [],
+    "minecraft:exposed_cut_copper": [],
     "minecraft:cut_copper": [],
-    "minecraft:cut_copper_slab": {
+    "minecraft:oxidized_cut_copper": [],
+    "minecraft:weathered_cut_copper": [],
+    "minecraft:waxed_exposed_cut_copper": [],
+    "minecraft:waxed_cut_copper": [],
+    "minecraft:waxed_oxidized_cut_copper": [],
+    "minecraft:waxed_weathered_cut_copper": [],
+    "minecraft:exposed_cut_copper_slab": {
+        "minecraft:vertical_half": "top"
+    },
+    "minecraft:exposed_double_cut_copper_slab": {
         "minecraft:vertical_half": "bottom"
     },
+    "minecraft:cut_copper_slab": {
+        "minecraft:vertical_half": "top"
+    },
+    "minecraft:double_cut_copper_slab": {
+        "minecraft:vertical_half": "bottom"
+    },
+    "minecraft:oxidized_cut_copper_slab": {
+        "minecraft:vertical_half": "top"
+    },
+    "minecraft:oxidized_double_cut_copper_slab": {
+        "minecraft:vertical_half": "bottom"
+    },
+    "minecraft:weathered_cut_copper_slab": {
+        "minecraft:vertical_half": "top"
+    },
+    "minecraft:weathered_double_cut_copper_slab": {
+        "minecraft:vertical_half": "bottom"
+    },
+    "minecraft:waxed_exposed_cut_copper_slab": {
+        "minecraft:vertical_half": "top"
+    },
+    "minecraft:waxed_exposed_double_cut_copper_slab": {
+        "minecraft:vertical_half": "bottom"
+    },
+    "minecraft:waxed_cut_copper_slab": {
+        "minecraft:vertical_half": "top"
+    },
+    "minecraft:waxed_double_cut_copper_slab": {
+        "minecraft:vertical_half": "bottom"
+    },
+    "minecraft:waxed_oxidized_cut_copper_slab": {
+        "minecraft:vertical_half": "top"
+    },
+    "minecraft:waxed_oxidized_double_cut_copper_slab": {
+        "minecraft:vertical_half": "bottom"
+    },
+    "minecraft:waxed_weathered_cut_copper_slab": {
+        "minecraft:vertical_half": "top"
+    },
+    "minecraft:waxed_weathered_double_cut_copper_slab": {
+        "minecraft:vertical_half": "bottom"
+    },
+    "minecraft:exposed_cut_copper_stairs": {
+        "upside_down_bit": true,
+        "weirdo_direction": 1
+    },
     "minecraft:cut_copper_stairs": {
-        "upside_down_bit": false,
-        "weirdo_direction": 3
+        "upside_down_bit": true,
+        "weirdo_direction": 1
+    },
+    "minecraft:oxidized_cut_copper_stairs": {
+        "upside_down_bit": true,
+        "weirdo_direction": 1
+    },
+    "minecraft:weathered_cut_copper_stairs": {
+        "upside_down_bit": true,
+        "weirdo_direction": 1
+    },
+    "minecraft:waxed_exposed_cut_copper_stairs": {
+        "upside_down_bit": true,
+        "weirdo_direction": 1
+    },
+    "minecraft:waxed_cut_copper_stairs": {
+        "upside_down_bit": true,
+        "weirdo_direction": 1
+    },
+    "minecraft:waxed_oxidized_cut_copper_stairs": {
+        "upside_down_bit": true,
+        "weirdo_direction": 1
+    },
+    "minecraft:waxed_weathered_cut_copper_stairs": {
+        "upside_down_bit": true,
+        "weirdo_direction": 1
+    },
+    "minecraft:exposed_copper_bulb": {
+        "lit": true,
+        "powered_bit": true
     },
     "minecraft:copper_bulb": {
-        "lit": false,
-        "powered_bit": false
+        "lit": true,
+        "powered_bit": true
+    },
+    "minecraft:oxidized_copper_bulb": {
+        "lit": true,
+        "powered_bit": true
+    },
+    "minecraft:weathered_copper_bulb": {
+        "lit": true,
+        "powered_bit": true
+    },
+    "minecraft:waxed_exposed_copper_bulb": {
+        "lit": true,
+        "powered_bit": true
+    },
+    "minecraft:waxed_copper_bulb": {
+        "lit": true,
+        "powered_bit": true
+    },
+    "minecraft:waxed_oxidized_copper_bulb": {
+        "lit": true,
+        "powered_bit": true
+    },
+    "minecraft:waxed_weathered_copper_bulb": {
+        "lit": true,
+        "powered_bit": true
+    },
+    "minecraft:exposed_copper_door": {
+        "door_hinge_bit": true,
+        "minecraft:cardinal_direction": "north",
+        "open_bit": true,
+        "upper_block_bit": true
     },
     "minecraft:copper_door": {
-        "door_hinge_bit": false,
-        "minecraft:cardinal_direction": "east",
-        "open_bit": false,
-        "upper_block_bit": false
+        "door_hinge_bit": true,
+        "minecraft:cardinal_direction": "north",
+        "open_bit": true,
+        "upper_block_bit": true
+    },
+    "minecraft:oxidized_copper_door": {
+        "door_hinge_bit": true,
+        "minecraft:cardinal_direction": "north",
+        "open_bit": true,
+        "upper_block_bit": true
+    },
+    "minecraft:weathered_copper_door": {
+        "door_hinge_bit": true,
+        "minecraft:cardinal_direction": "north",
+        "open_bit": true,
+        "upper_block_bit": true
+    },
+    "minecraft:waxed_exposed_copper_door": {
+        "door_hinge_bit": true,
+        "minecraft:cardinal_direction": "north",
+        "open_bit": true,
+        "upper_block_bit": true
+    },
+    "minecraft:waxed_copper_door": {
+        "door_hinge_bit": true,
+        "minecraft:cardinal_direction": "north",
+        "open_bit": true,
+        "upper_block_bit": true
+    },
+    "minecraft:waxed_oxidized_copper_door": {
+        "door_hinge_bit": true,
+        "minecraft:cardinal_direction": "north",
+        "open_bit": true,
+        "upper_block_bit": true
+    },
+    "minecraft:waxed_weathered_copper_door": {
+        "door_hinge_bit": true,
+        "minecraft:cardinal_direction": "north",
+        "open_bit": true,
+        "upper_block_bit": true
+    },
+    "minecraft:exposed_copper_trapdoor": {
+        "direction": 1,
+        "open_bit": true,
+        "upside_down_bit": true
     },
     "minecraft:copper_trapdoor": {
-        "direction": 3,
-        "open_bit": false,
-        "upside_down_bit": false
+        "direction": 1,
+        "open_bit": true,
+        "upside_down_bit": true
+    },
+    "minecraft:oxidized_copper_trapdoor": {
+        "direction": 1,
+        "open_bit": true,
+        "upside_down_bit": true
+    },
+    "minecraft:weathered_copper_trapdoor": {
+        "direction": 1,
+        "open_bit": true,
+        "upside_down_bit": true
+    },
+    "minecraft:waxed_exposed_copper_trapdoor": {
+        "direction": 1,
+        "open_bit": true,
+        "upside_down_bit": true
+    },
+    "minecraft:waxed_copper_trapdoor": {
+        "direction": 1,
+        "open_bit": true,
+        "upside_down_bit": true
+    },
+    "minecraft:waxed_oxidized_copper_trapdoor": {
+        "direction": 1,
+        "open_bit": true,
+        "upside_down_bit": true
+    },
+    "minecraft:waxed_weathered_copper_trapdoor": {
+        "direction": 1,
+        "open_bit": true,
+        "upside_down_bit": true
     },
     "minecraft:candle": {
-        "candles": 0,
-        "lit": false
+        "candles": 3,
+        "lit": true
+    },
+    "minecraft:black_candle": {
+        "candles": 3,
+        "lit": true
+    },
+    "minecraft:blue_candle": {
+        "candles": 3,
+        "lit": true
+    },
+    "minecraft:brown_candle": {
+        "candles": 3,
+        "lit": true
+    },
+    "minecraft:cyan_candle": {
+        "candles": 3,
+        "lit": true
+    },
+    "minecraft:gray_candle": {
+        "candles": 3,
+        "lit": true
+    },
+    "minecraft:green_candle": {
+        "candles": 3,
+        "lit": true
+    },
+    "minecraft:light_blue_candle": {
+        "candles": 3,
+        "lit": true
+    },
+    "minecraft:light_gray_candle": {
+        "candles": 3,
+        "lit": true
+    },
+    "minecraft:lime_candle": {
+        "candles": 3,
+        "lit": true
+    },
+    "minecraft:magenta_candle": {
+        "candles": 3,
+        "lit": true
+    },
+    "minecraft:orange_candle": {
+        "candles": 3,
+        "lit": true
+    },
+    "minecraft:pink_candle": {
+        "candles": 3,
+        "lit": true
+    },
+    "minecraft:purple_candle": {
+        "candles": 3,
+        "lit": true
+    },
+    "minecraft:red_candle": {
+        "candles": 3,
+        "lit": true
     },
     "minecraft:white_candle": {
-        "candles": 0,
-        "lit": false
+        "candles": 3,
+        "lit": true
+    },
+    "minecraft:yellow_candle": {
+        "candles": 3,
+        "lit": true
     },
     "minecraft:candle_cake": {
-        "lit": false
+        "lit": true
+    },
+    "minecraft:black_candle_cake": {
+        "lit": true
+    },
+    "minecraft:blue_candle_cake": {
+        "lit": true
+    },
+    "minecraft:brown_candle_cake": {
+        "lit": true
+    },
+    "minecraft:cyan_candle_cake": {
+        "lit": true
+    },
+    "minecraft:gray_candle_cake": {
+        "lit": true
+    },
+    "minecraft:green_candle_cake": {
+        "lit": true
+    },
+    "minecraft:light_blue_candle_cake": {
+        "lit": true
+    },
+    "minecraft:light_gray_candle_cake": {
+        "lit": true
+    },
+    "minecraft:lime_candle_cake": {
+        "lit": true
+    },
+    "minecraft:magenta_candle_cake": {
+        "lit": true
+    },
+    "minecraft:orange_candle_cake": {
+        "lit": true
+    },
+    "minecraft:pink_candle_cake": {
+        "lit": true
+    },
+    "minecraft:purple_candle_cake": {
+        "lit": true
+    },
+    "minecraft:red_candle_cake": {
+        "lit": true
     },
     "minecraft:white_candle_cake": {
-        "lit": false
+        "lit": true
+    },
+    "minecraft:yellow_candle_cake": {
+        "lit": true
     },
     "minecraft:hanging_roots": [],
     "minecraft:cave_vines": {
-        "growing_plant_age": 0
+        "growing_plant_age": 25
+    },
+    "minecraft:cave_vines_body_with_berries": {
+        "growing_plant_age": 25
+    },
+    "minecraft:cave_vines_head_with_berries": {
+        "growing_plant_age": 25
     },
     "minecraft:small_dripleaf_block": {
-        "minecraft:cardinal_direction": "north",
-        "upper_block_bit": false
+        "minecraft:cardinal_direction": "west",
+        "upper_block_bit": true
     },
     "minecraft:big_dripleaf": {
         "big_dripleaf_head": false,
         "big_dripleaf_tilt": "none",
-        "minecraft:cardinal_direction": "north"
+        "minecraft:cardinal_direction": "west"
     },
     "minecraft:infested_deepslate": {
         "pillar_axis": "y"
@@ -1225,96 +2085,111 @@
     "minecraft:packed_mud": [],
     "minecraft:mud_bricks": [],
     "minecraft:mud_brick_slab": {
+        "minecraft:vertical_half": "top"
+    },
+    "minecraft:mud_brick_double_slab": {
         "minecraft:vertical_half": "bottom"
     },
     "minecraft:mud_brick_stairs": {
-        "upside_down_bit": false,
-        "weirdo_direction": 3
+        "upside_down_bit": true,
+        "weirdo_direction": 1
     },
     "minecraft:mud_brick_wall": {
-        "wall_connection_type_east": "none",
-        "wall_connection_type_north": "none",
-        "wall_connection_type_south": "none",
-        "wall_connection_type_west": "none",
-        "wall_post_bit": false
+        "wall_connection_type_east": "tall",
+        "wall_connection_type_north": "tall",
+        "wall_connection_type_south": "tall",
+        "wall_connection_type_west": "tall",
+        "wall_post_bit": true
     },
     "minecraft:resin_block": [],
     "minecraft:resin_clump": {
-        "multi_face_direction_bits": 0
+        "multi_face_direction_bits": 63
     },
     "minecraft:resin_brick_slab": {
+        "minecraft:vertical_half": "top"
+    },
+    "minecraft:resin_brick_double_slab": {
         "minecraft:vertical_half": "bottom"
     },
     "minecraft:resin_brick_stairs": {
-        "upside_down_bit": false,
-        "weirdo_direction": 3
+        "upside_down_bit": true,
+        "weirdo_direction": 1
     },
     "minecraft:resin_brick_wall": {
-        "wall_connection_type_east": "none",
-        "wall_connection_type_north": "none",
-        "wall_connection_type_south": "none",
-        "wall_connection_type_west": "none",
-        "wall_post_bit": false
+        "wall_connection_type_east": "tall",
+        "wall_connection_type_north": "tall",
+        "wall_connection_type_south": "tall",
+        "wall_connection_type_west": "tall",
+        "wall_post_bit": true
     },
     "minecraft:resin_bricks": [],
     "minecraft:chiseled_resin_bricks": [],
     "minecraft:tuff": [],
     "minecraft:tuff_slab": {
+        "minecraft:vertical_half": "top"
+    },
+    "minecraft:tuff_double_slab": {
         "minecraft:vertical_half": "bottom"
     },
     "minecraft:tuff_stairs": {
-        "upside_down_bit": false,
-        "weirdo_direction": 3
+        "upside_down_bit": true,
+        "weirdo_direction": 1
     },
     "minecraft:tuff_wall": {
-        "wall_connection_type_east": "none",
-        "wall_connection_type_north": "none",
-        "wall_connection_type_south": "none",
-        "wall_connection_type_west": "none",
-        "wall_post_bit": false
+        "wall_connection_type_east": "tall",
+        "wall_connection_type_north": "tall",
+        "wall_connection_type_south": "tall",
+        "wall_connection_type_west": "tall",
+        "wall_post_bit": true
     },
     "minecraft:chiseled_tuff": [],
     "minecraft:tuff_bricks": [],
     "minecraft:tuff_brick_slab": {
+        "minecraft:vertical_half": "top"
+    },
+    "minecraft:tuff_brick_double_slab": {
         "minecraft:vertical_half": "bottom"
     },
     "minecraft:tuff_brick_stairs": {
-        "upside_down_bit": false,
-        "weirdo_direction": 3
+        "upside_down_bit": true,
+        "weirdo_direction": 1
     },
     "minecraft:tuff_brick_wall": {
-        "wall_connection_type_east": "none",
-        "wall_connection_type_north": "none",
-        "wall_connection_type_south": "none",
-        "wall_connection_type_west": "none",
-        "wall_post_bit": false
+        "wall_connection_type_east": "tall",
+        "wall_connection_type_north": "tall",
+        "wall_connection_type_south": "tall",
+        "wall_connection_type_west": "tall",
+        "wall_post_bit": true
     },
     "minecraft:chiseled_tuff_bricks": [],
     "minecraft:polished_tuff": [],
     "minecraft:polished_tuff_slab": {
+        "minecraft:vertical_half": "top"
+    },
+    "minecraft:polished_tuff_double_slab": {
         "minecraft:vertical_half": "bottom"
     },
     "minecraft:polished_tuff_stairs": {
-        "upside_down_bit": false,
-        "weirdo_direction": 3
+        "upside_down_bit": true,
+        "weirdo_direction": 1
     },
     "minecraft:polished_tuff_wall": {
-        "wall_connection_type_east": "none",
-        "wall_connection_type_north": "none",
-        "wall_connection_type_south": "none",
-        "wall_connection_type_west": "none",
-        "wall_post_bit": false
+        "wall_connection_type_east": "tall",
+        "wall_connection_type_north": "tall",
+        "wall_connection_type_south": "tall",
+        "wall_connection_type_west": "tall",
+        "wall_post_bit": true
     },
     "minecraft:cartography_table": [],
     "minecraft:crafting_table": [],
     "minecraft:fletching_table": [],
     "minecraft:loom": {
-        "direction": 2
+        "direction": 1
     },
     "minecraft:smithing_table": [],
     "minecraft:chorus_plant": [],
     "minecraft:chorus_flower": {
-        "age": 0
+        "age": 5
     },
     "minecraft:coal_ore": [],
     "minecraft:copper_ore": [],
@@ -1324,6 +2199,7 @@
     "minecraft:iron_ore": [],
     "minecraft:lapis_ore": [],
     "minecraft:redstone_ore": [],
+    "minecraft:lit_redstone_ore": [],
     "minecraft:deepslate_coal_ore": [],
     "minecraft:deepslate_copper_ore": [],
     "minecraft:deepslate_diamond_ore": [],
@@ -1332,616 +2208,725 @@
     "minecraft:deepslate_iron_ore": [],
     "minecraft:deepslate_lapis_ore": [],
     "minecraft:deepslate_redstone_ore": [],
+    "minecraft:lit_deepslate_redstone_ore": [],
     "minecraft:quartz_ore": [],
     "minecraft:nether_gold_ore": [],
     "minecraft:oak_log": {
         "pillar_axis": "y"
     },
+    "minecraft:stripped_oak_log": {
+        "pillar_axis": "y"
+    },
     "minecraft:oak_wood": {
+        "pillar_axis": "y"
+    },
+    "minecraft:stripped_oak_wood": {
         "pillar_axis": "y"
     },
     "minecraft:oak_planks": [],
     "minecraft:oak_fence": [],
     "minecraft:oak_slab": {
+        "minecraft:vertical_half": "top"
+    },
+    "minecraft:oak_double_slab": {
         "minecraft:vertical_half": "bottom"
     },
     "minecraft:fence_gate": {
-        "in_wall_bit": false,
-        "minecraft:cardinal_direction": "north",
-        "open_bit": false
+        "in_wall_bit": true,
+        "minecraft:cardinal_direction": "west",
+        "open_bit": true
     },
     "minecraft:oak_stairs": {
-        "upside_down_bit": false,
-        "weirdo_direction": 3
+        "upside_down_bit": true,
+        "weirdo_direction": 1
     },
     "minecraft:wooden_door": {
-        "door_hinge_bit": false,
-        "minecraft:cardinal_direction": "east",
-        "open_bit": false,
-        "upper_block_bit": false
+        "door_hinge_bit": true,
+        "minecraft:cardinal_direction": "north",
+        "open_bit": true,
+        "upper_block_bit": true
     },
     "minecraft:wooden_button": {
-        "button_pressed_bit": false,
-        "facing_direction": 0
+        "button_pressed_bit": true,
+        "facing_direction": 5
     },
     "minecraft:wooden_pressure_plate": {
-        "redstone_signal": 0
+        "redstone_signal": 15
     },
     "minecraft:trapdoor": {
-        "direction": 3,
-        "open_bit": false,
-        "upside_down_bit": false
+        "direction": 1,
+        "open_bit": true,
+        "upside_down_bit": true
     },
     "minecraft:spruce_log": {
+        "pillar_axis": "y"
+    },
+    "minecraft:stripped_spruce_log": {
         "pillar_axis": "y"
     },
     "minecraft:spruce_wood": {
         "pillar_axis": "y"
     },
+    "minecraft:stripped_spruce_wood": {
+        "pillar_axis": "y"
+    },
     "minecraft:spruce_planks": [],
     "minecraft:spruce_fence": [],
     "minecraft:spruce_slab": {
+        "minecraft:vertical_half": "top"
+    },
+    "minecraft:spruce_double_slab": {
         "minecraft:vertical_half": "bottom"
     },
     "minecraft:spruce_fence_gate": {
-        "in_wall_bit": false,
-        "minecraft:cardinal_direction": "north",
-        "open_bit": false
+        "in_wall_bit": true,
+        "minecraft:cardinal_direction": "west",
+        "open_bit": true
     },
     "minecraft:spruce_stairs": {
-        "upside_down_bit": false,
-        "weirdo_direction": 3
+        "upside_down_bit": true,
+        "weirdo_direction": 1
     },
     "minecraft:spruce_door": {
-        "door_hinge_bit": false,
-        "minecraft:cardinal_direction": "east",
-        "open_bit": false,
-        "upper_block_bit": false
+        "door_hinge_bit": true,
+        "minecraft:cardinal_direction": "north",
+        "open_bit": true,
+        "upper_block_bit": true
     },
     "minecraft:spruce_button": {
-        "button_pressed_bit": false,
-        "facing_direction": 0
+        "button_pressed_bit": true,
+        "facing_direction": 5
     },
     "minecraft:spruce_pressure_plate": {
-        "redstone_signal": 0
+        "redstone_signal": 15
     },
     "minecraft:spruce_trapdoor": {
-        "direction": 3,
-        "open_bit": false,
-        "upside_down_bit": false
+        "direction": 1,
+        "open_bit": true,
+        "upside_down_bit": true
     },
     "minecraft:birch_log": {
+        "pillar_axis": "y"
+    },
+    "minecraft:stripped_birch_log": {
         "pillar_axis": "y"
     },
     "minecraft:birch_wood": {
         "pillar_axis": "y"
     },
+    "minecraft:stripped_birch_wood": {
+        "pillar_axis": "y"
+    },
     "minecraft:birch_planks": [],
     "minecraft:birch_fence": [],
     "minecraft:birch_slab": {
+        "minecraft:vertical_half": "top"
+    },
+    "minecraft:birch_double_slab": {
         "minecraft:vertical_half": "bottom"
     },
     "minecraft:birch_fence_gate": {
-        "in_wall_bit": false,
-        "minecraft:cardinal_direction": "north",
-        "open_bit": false
+        "in_wall_bit": true,
+        "minecraft:cardinal_direction": "west",
+        "open_bit": true
     },
     "minecraft:birch_stairs": {
-        "upside_down_bit": false,
-        "weirdo_direction": 3
+        "upside_down_bit": true,
+        "weirdo_direction": 1
     },
     "minecraft:birch_door": {
-        "door_hinge_bit": false,
-        "minecraft:cardinal_direction": "east",
-        "open_bit": false,
-        "upper_block_bit": false
+        "door_hinge_bit": true,
+        "minecraft:cardinal_direction": "north",
+        "open_bit": true,
+        "upper_block_bit": true
     },
     "minecraft:birch_button": {
-        "button_pressed_bit": false,
-        "facing_direction": 0
+        "button_pressed_bit": true,
+        "facing_direction": 5
     },
     "minecraft:birch_pressure_plate": {
-        "redstone_signal": 0
+        "redstone_signal": 15
     },
     "minecraft:birch_trapdoor": {
-        "direction": 3,
-        "open_bit": false,
-        "upside_down_bit": false
+        "direction": 1,
+        "open_bit": true,
+        "upside_down_bit": true
     },
     "minecraft:jungle_log": {
+        "pillar_axis": "y"
+    },
+    "minecraft:stripped_jungle_log": {
         "pillar_axis": "y"
     },
     "minecraft:jungle_wood": {
         "pillar_axis": "y"
     },
+    "minecraft:stripped_jungle_wood": {
+        "pillar_axis": "y"
+    },
     "minecraft:jungle_planks": [],
     "minecraft:jungle_fence": [],
     "minecraft:jungle_slab": {
+        "minecraft:vertical_half": "top"
+    },
+    "minecraft:jungle_double_slab": {
         "minecraft:vertical_half": "bottom"
     },
     "minecraft:jungle_fence_gate": {
-        "in_wall_bit": false,
-        "minecraft:cardinal_direction": "north",
-        "open_bit": false
+        "in_wall_bit": true,
+        "minecraft:cardinal_direction": "west",
+        "open_bit": true
     },
     "minecraft:jungle_stairs": {
-        "upside_down_bit": false,
-        "weirdo_direction": 3
+        "upside_down_bit": true,
+        "weirdo_direction": 1
     },
     "minecraft:jungle_door": {
-        "door_hinge_bit": false,
-        "minecraft:cardinal_direction": "east",
-        "open_bit": false,
-        "upper_block_bit": false
+        "door_hinge_bit": true,
+        "minecraft:cardinal_direction": "north",
+        "open_bit": true,
+        "upper_block_bit": true
     },
     "minecraft:jungle_button": {
-        "button_pressed_bit": false,
-        "facing_direction": 0
+        "button_pressed_bit": true,
+        "facing_direction": 5
     },
     "minecraft:jungle_pressure_plate": {
-        "redstone_signal": 0
+        "redstone_signal": 15
     },
     "minecraft:jungle_trapdoor": {
-        "direction": 3,
-        "open_bit": false,
-        "upside_down_bit": false
+        "direction": 1,
+        "open_bit": true,
+        "upside_down_bit": true
     },
     "minecraft:acacia_log": {
+        "pillar_axis": "y"
+    },
+    "minecraft:stripped_acacia_log": {
         "pillar_axis": "y"
     },
     "minecraft:acacia_wood": {
         "pillar_axis": "y"
     },
+    "minecraft:stripped_acacia_wood": {
+        "pillar_axis": "y"
+    },
     "minecraft:acacia_planks": [],
     "minecraft:acacia_fence": [],
     "minecraft:acacia_slab": {
+        "minecraft:vertical_half": "top"
+    },
+    "minecraft:acacia_double_slab": {
         "minecraft:vertical_half": "bottom"
     },
     "minecraft:acacia_fence_gate": {
-        "in_wall_bit": false,
-        "minecraft:cardinal_direction": "north",
-        "open_bit": false
+        "in_wall_bit": true,
+        "minecraft:cardinal_direction": "west",
+        "open_bit": true
     },
     "minecraft:acacia_stairs": {
-        "upside_down_bit": false,
-        "weirdo_direction": 3
+        "upside_down_bit": true,
+        "weirdo_direction": 1
     },
     "minecraft:acacia_door": {
-        "door_hinge_bit": false,
-        "minecraft:cardinal_direction": "east",
-        "open_bit": false,
-        "upper_block_bit": false
+        "door_hinge_bit": true,
+        "minecraft:cardinal_direction": "north",
+        "open_bit": true,
+        "upper_block_bit": true
     },
     "minecraft:acacia_button": {
-        "button_pressed_bit": false,
-        "facing_direction": 0
+        "button_pressed_bit": true,
+        "facing_direction": 5
     },
     "minecraft:acacia_pressure_plate": {
-        "redstone_signal": 0
+        "redstone_signal": 15
     },
     "minecraft:acacia_trapdoor": {
-        "direction": 3,
-        "open_bit": false,
-        "upside_down_bit": false
+        "direction": 1,
+        "open_bit": true,
+        "upside_down_bit": true
     },
     "minecraft:dark_oak_log": {
+        "pillar_axis": "y"
+    },
+    "minecraft:stripped_dark_oak_log": {
         "pillar_axis": "y"
     },
     "minecraft:dark_oak_wood": {
         "pillar_axis": "y"
     },
+    "minecraft:stripped_dark_oak_wood": {
+        "pillar_axis": "y"
+    },
     "minecraft:dark_oak_planks": [],
     "minecraft:dark_oak_fence": [],
     "minecraft:dark_oak_slab": {
+        "minecraft:vertical_half": "top"
+    },
+    "minecraft:dark_oak_double_slab": {
         "minecraft:vertical_half": "bottom"
     },
     "minecraft:dark_oak_fence_gate": {
-        "in_wall_bit": false,
-        "minecraft:cardinal_direction": "north",
-        "open_bit": false
+        "in_wall_bit": true,
+        "minecraft:cardinal_direction": "west",
+        "open_bit": true
     },
     "minecraft:dark_oak_stairs": {
-        "upside_down_bit": false,
-        "weirdo_direction": 3
+        "upside_down_bit": true,
+        "weirdo_direction": 1
     },
     "minecraft:dark_oak_door": {
-        "door_hinge_bit": false,
-        "minecraft:cardinal_direction": "east",
-        "open_bit": false,
-        "upper_block_bit": false
+        "door_hinge_bit": true,
+        "minecraft:cardinal_direction": "north",
+        "open_bit": true,
+        "upper_block_bit": true
     },
     "minecraft:dark_oak_button": {
-        "button_pressed_bit": false,
-        "facing_direction": 0
+        "button_pressed_bit": true,
+        "facing_direction": 5
     },
     "minecraft:dark_oak_pressure_plate": {
-        "redstone_signal": 0
+        "redstone_signal": 15
     },
     "minecraft:dark_oak_trapdoor": {
-        "direction": 3,
-        "open_bit": false,
-        "upside_down_bit": false
+        "direction": 1,
+        "open_bit": true,
+        "upside_down_bit": true
     },
     "minecraft:mangrove_log": {
+        "pillar_axis": "y"
+    },
+    "minecraft:stripped_mangrove_log": {
         "pillar_axis": "y"
     },
     "minecraft:mangrove_wood": {
         "pillar_axis": "y"
     },
+    "minecraft:stripped_mangrove_wood": {
+        "pillar_axis": "y"
+    },
     "minecraft:mangrove_planks": [],
     "minecraft:mangrove_fence": [],
     "minecraft:mangrove_slab": {
+        "minecraft:vertical_half": "top"
+    },
+    "minecraft:mangrove_double_slab": {
         "minecraft:vertical_half": "bottom"
     },
     "minecraft:mangrove_fence_gate": {
-        "in_wall_bit": false,
-        "minecraft:cardinal_direction": "north",
-        "open_bit": false
+        "in_wall_bit": true,
+        "minecraft:cardinal_direction": "west",
+        "open_bit": true
     },
     "minecraft:mangrove_stairs": {
-        "upside_down_bit": false,
-        "weirdo_direction": 3
+        "upside_down_bit": true,
+        "weirdo_direction": 1
     },
     "minecraft:mangrove_door": {
-        "door_hinge_bit": false,
-        "minecraft:cardinal_direction": "east",
-        "open_bit": false,
-        "upper_block_bit": false
+        "door_hinge_bit": true,
+        "minecraft:cardinal_direction": "north",
+        "open_bit": true,
+        "upper_block_bit": true
     },
     "minecraft:mangrove_button": {
-        "button_pressed_bit": false,
-        "facing_direction": 0
+        "button_pressed_bit": true,
+        "facing_direction": 5
     },
     "minecraft:mangrove_pressure_plate": {
-        "redstone_signal": 0
+        "redstone_signal": 15
     },
     "minecraft:mangrove_trapdoor": {
-        "direction": 3,
-        "open_bit": false,
-        "upside_down_bit": false
+        "direction": 1,
+        "open_bit": true,
+        "upside_down_bit": true
     },
     "minecraft:crimson_stem": {
+        "pillar_axis": "y"
+    },
+    "minecraft:stripped_crimson_stem": {
         "pillar_axis": "y"
     },
     "minecraft:crimson_hyphae": {
         "pillar_axis": "y"
     },
+    "minecraft:stripped_crimson_hyphae": {
+        "pillar_axis": "y"
+    },
     "minecraft:crimson_planks": [],
     "minecraft:crimson_fence": [],
     "minecraft:crimson_slab": {
+        "minecraft:vertical_half": "top"
+    },
+    "minecraft:crimson_double_slab": {
         "minecraft:vertical_half": "bottom"
     },
     "minecraft:crimson_fence_gate": {
-        "in_wall_bit": false,
-        "minecraft:cardinal_direction": "north",
-        "open_bit": false
+        "in_wall_bit": true,
+        "minecraft:cardinal_direction": "west",
+        "open_bit": true
     },
     "minecraft:crimson_stairs": {
-        "upside_down_bit": false,
-        "weirdo_direction": 3
+        "upside_down_bit": true,
+        "weirdo_direction": 1
     },
     "minecraft:crimson_door": {
-        "door_hinge_bit": false,
-        "minecraft:cardinal_direction": "east",
-        "open_bit": false,
-        "upper_block_bit": false
+        "door_hinge_bit": true,
+        "minecraft:cardinal_direction": "north",
+        "open_bit": true,
+        "upper_block_bit": true
     },
     "minecraft:crimson_button": {
-        "button_pressed_bit": false,
-        "facing_direction": 0
+        "button_pressed_bit": true,
+        "facing_direction": 5
     },
     "minecraft:crimson_pressure_plate": {
-        "redstone_signal": 0
+        "redstone_signal": 15
     },
     "minecraft:crimson_trapdoor": {
-        "direction": 3,
-        "open_bit": false,
-        "upside_down_bit": false
+        "direction": 1,
+        "open_bit": true,
+        "upside_down_bit": true
     },
     "minecraft:warped_stem": {
+        "pillar_axis": "y"
+    },
+    "minecraft:stripped_warped_stem": {
         "pillar_axis": "y"
     },
     "minecraft:warped_hyphae": {
         "pillar_axis": "y"
     },
+    "minecraft:stripped_warped_hyphae": {
+        "pillar_axis": "y"
+    },
     "minecraft:warped_planks": [],
     "minecraft:warped_fence": [],
     "minecraft:warped_slab": {
+        "minecraft:vertical_half": "top"
+    },
+    "minecraft:warped_double_slab": {
         "minecraft:vertical_half": "bottom"
     },
     "minecraft:warped_fence_gate": {
-        "in_wall_bit": false,
-        "minecraft:cardinal_direction": "north",
-        "open_bit": false
+        "in_wall_bit": true,
+        "minecraft:cardinal_direction": "west",
+        "open_bit": true
     },
     "minecraft:warped_stairs": {
-        "upside_down_bit": false,
-        "weirdo_direction": 3
+        "upside_down_bit": true,
+        "weirdo_direction": 1
     },
     "minecraft:warped_door": {
-        "door_hinge_bit": false,
-        "minecraft:cardinal_direction": "east",
-        "open_bit": false,
-        "upper_block_bit": false
+        "door_hinge_bit": true,
+        "minecraft:cardinal_direction": "north",
+        "open_bit": true,
+        "upper_block_bit": true
     },
     "minecraft:warped_button": {
-        "button_pressed_bit": false,
-        "facing_direction": 0
+        "button_pressed_bit": true,
+        "facing_direction": 5
     },
     "minecraft:warped_pressure_plate": {
-        "redstone_signal": 0
+        "redstone_signal": 15
     },
     "minecraft:warped_trapdoor": {
-        "direction": 3,
-        "open_bit": false,
-        "upside_down_bit": false
+        "direction": 1,
+        "open_bit": true,
+        "upside_down_bit": true
     },
     "minecraft:cherry_log": {
+        "pillar_axis": "y"
+    },
+    "minecraft:stripped_cherry_log": {
         "pillar_axis": "y"
     },
     "minecraft:cherry_wood": {
         "pillar_axis": "y"
     },
+    "minecraft:stripped_cherry_wood": {
+        "pillar_axis": "y"
+    },
     "minecraft:cherry_planks": [],
     "minecraft:cherry_fence": [],
     "minecraft:cherry_slab": {
+        "minecraft:vertical_half": "top"
+    },
+    "minecraft:cherry_double_slab": {
         "minecraft:vertical_half": "bottom"
     },
     "minecraft:cherry_fence_gate": {
-        "in_wall_bit": false,
-        "minecraft:cardinal_direction": "north",
-        "open_bit": false
+        "in_wall_bit": true,
+        "minecraft:cardinal_direction": "west",
+        "open_bit": true
     },
     "minecraft:cherry_stairs": {
-        "upside_down_bit": false,
-        "weirdo_direction": 3
+        "upside_down_bit": true,
+        "weirdo_direction": 1
     },
     "minecraft:cherry_door": {
-        "door_hinge_bit": false,
-        "minecraft:cardinal_direction": "east",
-        "open_bit": false,
-        "upper_block_bit": false
+        "door_hinge_bit": true,
+        "minecraft:cardinal_direction": "north",
+        "open_bit": true,
+        "upper_block_bit": true
     },
     "minecraft:cherry_button": {
-        "button_pressed_bit": false,
-        "facing_direction": 0
+        "button_pressed_bit": true,
+        "facing_direction": 5
     },
     "minecraft:cherry_pressure_plate": {
-        "redstone_signal": 0
+        "redstone_signal": 15
     },
     "minecraft:cherry_trapdoor": {
-        "direction": 3,
-        "open_bit": false,
-        "upside_down_bit": false
+        "direction": 1,
+        "open_bit": true,
+        "upside_down_bit": true
     },
     "minecraft:pale_oak_log": {
+        "pillar_axis": "y"
+    },
+    "minecraft:stripped_pale_oak_log": {
         "pillar_axis": "y"
     },
     "minecraft:pale_oak_wood": {
         "pillar_axis": "y"
     },
+    "minecraft:stripped_pale_oak_wood": {
+        "pillar_axis": "y"
+    },
     "minecraft:pale_oak_planks": [],
     "minecraft:pale_oak_fence": [],
     "minecraft:pale_oak_slab": {
+        "minecraft:vertical_half": "top"
+    },
+    "minecraft:pale_oak_double_slab": {
         "minecraft:vertical_half": "bottom"
     },
     "minecraft:pale_oak_fence_gate": {
-        "in_wall_bit": false,
-        "minecraft:cardinal_direction": "north",
-        "open_bit": false
+        "in_wall_bit": true,
+        "minecraft:cardinal_direction": "west",
+        "open_bit": true
     },
     "minecraft:pale_oak_stairs": {
-        "upside_down_bit": false,
-        "weirdo_direction": 3
+        "upside_down_bit": true,
+        "weirdo_direction": 1
     },
     "minecraft:pale_oak_door": {
-        "door_hinge_bit": false,
-        "minecraft:cardinal_direction": "east",
-        "open_bit": false,
-        "upper_block_bit": false
+        "door_hinge_bit": true,
+        "minecraft:cardinal_direction": "north",
+        "open_bit": true,
+        "upper_block_bit": true
     },
     "minecraft:pale_oak_button": {
-        "button_pressed_bit": false,
-        "facing_direction": 0
+        "button_pressed_bit": true,
+        "facing_direction": 5
     },
     "minecraft:pale_oak_pressure_plate": {
-        "redstone_signal": 0
+        "redstone_signal": 15
     },
     "minecraft:pale_oak_trapdoor": {
-        "direction": 3,
-        "open_bit": false,
-        "upside_down_bit": false
+        "direction": 1,
+        "open_bit": true,
+        "upside_down_bit": true
     },
     "minecraft:bamboo_block": {
+        "pillar_axis": "y"
+    },
+    "minecraft:stripped_bamboo_block": {
         "pillar_axis": "y"
     },
     "minecraft:bamboo_planks": [],
     "minecraft:bamboo_fence": [],
     "minecraft:bamboo_slab": {
+        "minecraft:vertical_half": "top"
+    },
+    "minecraft:bamboo_double_slab": {
         "minecraft:vertical_half": "bottom"
     },
     "minecraft:bamboo_fence_gate": {
-        "in_wall_bit": false,
-        "minecraft:cardinal_direction": "north",
-        "open_bit": false
+        "in_wall_bit": true,
+        "minecraft:cardinal_direction": "west",
+        "open_bit": true
     },
     "minecraft:bamboo_stairs": {
-        "upside_down_bit": false,
-        "weirdo_direction": 3
+        "upside_down_bit": true,
+        "weirdo_direction": 1
     },
     "minecraft:bamboo_door": {
-        "door_hinge_bit": false,
-        "minecraft:cardinal_direction": "east",
-        "open_bit": false,
-        "upper_block_bit": false
+        "door_hinge_bit": true,
+        "minecraft:cardinal_direction": "north",
+        "open_bit": true,
+        "upper_block_bit": true
     },
     "minecraft:bamboo_button": {
-        "button_pressed_bit": false,
-        "facing_direction": 0
+        "button_pressed_bit": true,
+        "facing_direction": 5
     },
     "minecraft:bamboo_pressure_plate": {
-        "redstone_signal": 0
+        "redstone_signal": 15
     },
     "minecraft:bamboo_trapdoor": {
-        "direction": 3,
-        "open_bit": false,
-        "upside_down_bit": false
+        "direction": 1,
+        "open_bit": true,
+        "upside_down_bit": true
     },
     "minecraft:bamboo_mosaic": [],
     "minecraft:bamboo_mosaic_slab": {
+        "minecraft:vertical_half": "top"
+    },
+    "minecraft:bamboo_mosaic_double_slab": {
         "minecraft:vertical_half": "bottom"
     },
     "minecraft:bamboo_mosaic_stairs": {
-        "upside_down_bit": false,
-        "weirdo_direction": 3
+        "upside_down_bit": true,
+        "weirdo_direction": 1
     },
     "minecraft:cauldron": {
         "cauldron_liquid": "water",
-        "fill_level": 1
+        "fill_level": 6
     },
     "minecraft:crimson_nylium": [],
     "minecraft:warped_nylium": [],
     "minecraft:standing_sign": {
-        "ground_sign_direction": 0
+        "ground_sign_direction": 15
     },
     "minecraft:wall_sign": {
-        "facing_direction": 2
+        "facing_direction": 4
     },
     "minecraft:oak_hanging_sign": {
         "attached_bit": false,
-        "facing_direction": 2,
+        "facing_direction": 4,
         "ground_sign_direction": 0,
         "hanging": false
     },
     "minecraft:spruce_standing_sign": {
-        "ground_sign_direction": 0
+        "ground_sign_direction": 15
     },
     "minecraft:spruce_wall_sign": {
-        "facing_direction": 2
+        "facing_direction": 4
     },
     "minecraft:spruce_hanging_sign": {
         "attached_bit": false,
-        "facing_direction": 2,
+        "facing_direction": 4,
         "ground_sign_direction": 0,
         "hanging": false
     },
     "minecraft:birch_standing_sign": {
-        "ground_sign_direction": 0
+        "ground_sign_direction": 15
     },
     "minecraft:birch_wall_sign": {
-        "facing_direction": 2
+        "facing_direction": 4
     },
     "minecraft:birch_hanging_sign": {
         "attached_bit": false,
-        "facing_direction": 2,
+        "facing_direction": 4,
         "ground_sign_direction": 0,
         "hanging": false
     },
     "minecraft:jungle_standing_sign": {
-        "ground_sign_direction": 0
+        "ground_sign_direction": 15
     },
     "minecraft:jungle_wall_sign": {
-        "facing_direction": 2
+        "facing_direction": 4
     },
     "minecraft:jungle_hanging_sign": {
         "attached_bit": false,
-        "facing_direction": 2,
+        "facing_direction": 4,
         "ground_sign_direction": 0,
         "hanging": false
     },
     "minecraft:acacia_standing_sign": {
-        "ground_sign_direction": 0
+        "ground_sign_direction": 15
     },
     "minecraft:acacia_wall_sign": {
-        "facing_direction": 2
+        "facing_direction": 4
     },
     "minecraft:acacia_hanging_sign": {
         "attached_bit": false,
-        "facing_direction": 2,
+        "facing_direction": 4,
         "ground_sign_direction": 0,
         "hanging": false
     },
     "minecraft:darkoak_standing_sign": {
-        "ground_sign_direction": 0
+        "ground_sign_direction": 15
     },
     "minecraft:darkoak_wall_sign": {
-        "facing_direction": 2
+        "facing_direction": 4
     },
     "minecraft:dark_oak_hanging_sign": {
         "attached_bit": false,
-        "facing_direction": 2,
+        "facing_direction": 4,
         "ground_sign_direction": 0,
         "hanging": false
     },
     "minecraft:mangrove_standing_sign": {
-        "ground_sign_direction": 0
+        "ground_sign_direction": 15
     },
     "minecraft:mangrove_wall_sign": {
-        "facing_direction": 2
+        "facing_direction": 4
     },
     "minecraft:mangrove_hanging_sign": {
         "attached_bit": false,
-        "facing_direction": 2,
+        "facing_direction": 4,
         "ground_sign_direction": 0,
         "hanging": false
     },
     "minecraft:crimson_standing_sign": {
-        "ground_sign_direction": 0
+        "ground_sign_direction": 15
     },
     "minecraft:crimson_wall_sign": {
-        "facing_direction": 2
+        "facing_direction": 4
     },
     "minecraft:crimson_hanging_sign": {
         "attached_bit": false,
-        "facing_direction": 2,
+        "facing_direction": 4,
         "ground_sign_direction": 0,
         "hanging": false
     },
     "minecraft:warped_standing_sign": {
-        "ground_sign_direction": 0
+        "ground_sign_direction": 15
     },
     "minecraft:warped_wall_sign": {
-        "facing_direction": 2
+        "facing_direction": 4
     },
     "minecraft:warped_hanging_sign": {
         "attached_bit": false,
-        "facing_direction": 2,
+        "facing_direction": 4,
         "ground_sign_direction": 0,
         "hanging": false
     },
     "minecraft:cherry_standing_sign": {
-        "ground_sign_direction": 0
+        "ground_sign_direction": 15
     },
     "minecraft:cherry_wall_sign": {
-        "facing_direction": 2
+        "facing_direction": 4
     },
     "minecraft:cherry_hanging_sign": {
         "attached_bit": false,
-        "facing_direction": 2,
+        "facing_direction": 4,
         "ground_sign_direction": 0,
         "hanging": false
     },
     "minecraft:pale_oak_standing_sign": {
-        "ground_sign_direction": 0
+        "ground_sign_direction": 15
     },
     "minecraft:pale_oak_wall_sign": {
-        "facing_direction": 2
+        "facing_direction": 4
     },
     "minecraft:pale_oak_hanging_sign": {
         "attached_bit": false,
-        "facing_direction": 2,
+        "facing_direction": 4,
         "ground_sign_direction": 0,
         "hanging": false
     },
     "minecraft:bamboo_standing_sign": {
-        "ground_sign_direction": 0
+        "ground_sign_direction": 15
     },
     "minecraft:bamboo_wall_sign": {
-        "facing_direction": 2
+        "facing_direction": 4
     },
     "minecraft:bamboo_hanging_sign": {
         "attached_bit": false,
-        "facing_direction": 2,
+        "facing_direction": 4,
         "ground_sign_direction": 0,
         "hanging": false
     }
